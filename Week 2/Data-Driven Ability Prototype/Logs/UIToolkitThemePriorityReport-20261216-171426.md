@@ -1,0 +1,1395 @@
+# UI Toolkit theme priority scan
+
+This report lists the themes that extend the built-in theme and style Unity
+controls. Their selectors now override Unity's built-in styles regardless of
+specificity; review them to ensure they work as intended. Regenerate this
+report with 'Scan affected themes' in Project Settings > UI Toolkit.
+
+## Packages/com.unity.dt.app-ui/PackageResources/Styles/Themes/App UI - Dark - Large.tss
+- `.unity-disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:2 — read-only package content
+- `.unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field__input:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:hover > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:hover:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:focus:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-text-field` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:18 — read-only package content
+- `.unity-text-field.appui-text-cursor--transparent` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:22 — read-only package content
+- `.unity-base-text-field__input--placeholder` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:26 — read-only package content
+- `.unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:30 — read-only package content
+- `.unity-base-text-field__input > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:30 — read-only package content
+- `.unity-base-text-field__input:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:36 — read-only package content
+- `.unity-base-text-field__input:disabled > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:36 — read-only package content
+- `.unity-text-element__selectable` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:42 — read-only package content
+- `.unity-collection-view__item` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:46 — read-only package content
+- `.appui .unity-collection-view__item:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:50 — read-only package content
+- `.unity-collection-view__item--selected:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:55 — read-only package content
+- `.unity-collection-view:focus .unity-collection-view__item--selected` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:60 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:77 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:86 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:95 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:95 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:105 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:114 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:123 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:123 — read-only package content
+- `.appui--ltr .appui-actiongroup .appui-actiongroup__item.unity-first-child.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:142 — read-only package content
+- `.appui--rtl .appui-actiongroup .appui-actiongroup__item.unity-first-child.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:142 — read-only package content
+- `.appui-boundsfield__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/BoundsField.uss:25 — read-only package content
+- `.appui-button--quiet.unity-disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Button.uss:262 — read-only package content
+- `.appui-colorwheel.unity-disabled .appui-colorwheel__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:74 — read-only package content
+- `.appui-colorwheel.unity-disabled:hover .appui-colorwheel__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:83 — read-only package content
+- `.appui-svsquare.unity-disabled .appui-svsquare__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:149 — read-only package content
+- `.appui-svsquare.unity-disabled:hover .appui-svsquare__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:155 — read-only package content
+- `.appui-date-field__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DateField.uss:52 — read-only package content
+- `.appui-date-field__input > .unity-text-field__input > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DateField.uss:57 — read-only package content
+- `.appui-dropzone--acceptdrag .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:87 — read-only package content
+- `.appui-dropzone--acceptdrag:hover .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:91 — read-only package content
+- `.appui-dropzone--acceptdrag.is-hovered .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:91 — read-only package content
+- `.appui-dropzone--rejectdrag .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:96 — read-only package content
+- `.appui-dropzone--rejectdrag:hover .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:100 — read-only package content
+- `.appui-dropzone--rejectdrag.is-hovered .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:100 — read-only package content
+- `.appui-fab.appui-fab--accent *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/FAB.uss:19 — read-only package content
+- `.appui-numericalfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/NumericalField.uss:89 — read-only package content
+- `.appui--rtl .appui-numericalfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/NumericalField.uss:94 — read-only package content
+- `.appui-grid-view .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/GridView.uss:72 — read-only package content
+- `.appui--rtl .appui-grid-view .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/GridView.uss:77 — read-only package content
+- `.unity-disabled.appui-heading` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Heading.uss:60 — read-only package content
+- `.unity-disabled .appui-heading` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Heading.uss:60 — read-only package content
+- `.unity-disabled .appui-icon` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Icon.uss:14 — read-only package content
+- `.unity-disabled.appui-icon` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Icon.uss:14 — read-only package content
+- `.appui-rectfield__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/RectField.uss:25 — read-only package content
+- `.unity-scroller` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:2 — read-only package content
+- `.unity-repeat-button` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:6 — read-only package content
+- `.appui--ltr .unity-scroll-view__content-and-vertical-scroll-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:10 — read-only package content
+- `.appui--rtl .unity-scroll-view__content-and-vertical-scroll-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:14 — read-only package content
+- `.unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:18 — read-only package content
+- `.unity-scroller--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:22 — read-only package content
+- `.unity-scroller > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:26 — read-only package content
+- `.unity-scroller--vertical > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:30 — read-only package content
+- `.unity-scroller--horizontal > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:35 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:40 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:44 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:44 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:49 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:54 — read-only package content
+- `.unity-scroller--vertical .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:60 — read-only package content
+- `.unity-scroller--horizontal .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:64 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:68 — read-only package content
+- `.unity-scroller .unity-base-slider__input:focus:enabled .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:72 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger:active:enabled .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:72 — read-only package content
+- `.unity-scroller .unity-base-slider__input:focus:enabled .unity-base-slider__dragger:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:77 — read-only package content
+- `.unity-scroller .unity-base-slider__input:disabled .unity-base-slider__dragger:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:81 — read-only package content
+- `.unity-scroller--vertical .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:85 — read-only package content
+- `.unity-scroller--horizontal .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:90 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:11 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:15 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:19 — read-only package content
+- `.appui-splitview .unity-two-pane-split-view__dragline--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:23 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:29 — read-only package content
+- `.appui-splitview .unity-two-pane-split-view__dragline--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:33 — read-only package content
+- `.appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:39 — read-only package content
+- `.appui--ltr .appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:45 — read-only package content
+- `.appui--rtl .appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:54 — read-only package content
+- `.appui-tabs .unity-scroll-view__content-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Tabs.uss:34 — read-only package content
+- `.unity-disabled.appui-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled .appui-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled.appui-localized-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled .appui-localized-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.appui-textarea .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextArea.uss:29 — read-only package content
+- `.appui-textfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextField.uss:93 — read-only package content
+- `.appui--rtl .appui-textfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextField.uss:98 — read-only package content
+- `.appui-vector2field__container > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector2Field.uss:18 — read-only package content
+- `.appui-vector3field__container > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector3Field.uss:18 — read-only package content
+- `.appui-vector4field__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector4Field.uss:25 — read-only package content
+- `.unity-editor` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Cursors.uss:47 — read-only package content
+- `.appui-thread__replies .unity-scroll-view__content-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Thread.uss:63 — read-only package content
+- `.appui-reaction-picker__grid .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:20 — read-only package content
+- `.appui--rtl .appui-reaction-picker__grid .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:28 — read-only package content
+- `.appui-reaction-picker__grid .unity-scroll-view__content-viewport` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:33 — read-only package content
+- `.unity-hidden` — Packages/com.unity.dt.app-ui/PackageResources/Styles/App UI.uss:92 — read-only package content
+
+## Packages/com.unity.dt.app-ui/PackageResources/Styles/Themes/App UI - Dark - Medium.tss
+- `.unity-disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:2 — read-only package content
+- `.unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field__input:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:hover > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:hover:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:focus:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-text-field` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:18 — read-only package content
+- `.unity-text-field.appui-text-cursor--transparent` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:22 — read-only package content
+- `.unity-base-text-field__input--placeholder` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:26 — read-only package content
+- `.unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:30 — read-only package content
+- `.unity-base-text-field__input > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:30 — read-only package content
+- `.unity-base-text-field__input:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:36 — read-only package content
+- `.unity-base-text-field__input:disabled > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:36 — read-only package content
+- `.unity-text-element__selectable` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:42 — read-only package content
+- `.unity-collection-view__item` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:46 — read-only package content
+- `.appui .unity-collection-view__item:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:50 — read-only package content
+- `.unity-collection-view__item--selected:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:55 — read-only package content
+- `.unity-collection-view:focus .unity-collection-view__item--selected` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:60 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:77 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:86 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:95 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:95 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:105 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:114 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:123 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:123 — read-only package content
+- `.appui--ltr .appui-actiongroup .appui-actiongroup__item.unity-first-child.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:142 — read-only package content
+- `.appui--rtl .appui-actiongroup .appui-actiongroup__item.unity-first-child.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:142 — read-only package content
+- `.appui-boundsfield__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/BoundsField.uss:25 — read-only package content
+- `.appui-button--quiet.unity-disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Button.uss:262 — read-only package content
+- `.appui-colorwheel.unity-disabled .appui-colorwheel__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:74 — read-only package content
+- `.appui-colorwheel.unity-disabled:hover .appui-colorwheel__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:83 — read-only package content
+- `.appui-svsquare.unity-disabled .appui-svsquare__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:149 — read-only package content
+- `.appui-svsquare.unity-disabled:hover .appui-svsquare__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:155 — read-only package content
+- `.appui-date-field__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DateField.uss:52 — read-only package content
+- `.appui-date-field__input > .unity-text-field__input > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DateField.uss:57 — read-only package content
+- `.appui-dropzone--acceptdrag .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:87 — read-only package content
+- `.appui-dropzone--acceptdrag:hover .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:91 — read-only package content
+- `.appui-dropzone--acceptdrag.is-hovered .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:91 — read-only package content
+- `.appui-dropzone--rejectdrag .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:96 — read-only package content
+- `.appui-dropzone--rejectdrag:hover .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:100 — read-only package content
+- `.appui-dropzone--rejectdrag.is-hovered .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:100 — read-only package content
+- `.appui-fab.appui-fab--accent *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/FAB.uss:19 — read-only package content
+- `.appui-numericalfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/NumericalField.uss:89 — read-only package content
+- `.appui--rtl .appui-numericalfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/NumericalField.uss:94 — read-only package content
+- `.appui-grid-view .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/GridView.uss:72 — read-only package content
+- `.appui--rtl .appui-grid-view .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/GridView.uss:77 — read-only package content
+- `.unity-disabled.appui-heading` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Heading.uss:60 — read-only package content
+- `.unity-disabled .appui-heading` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Heading.uss:60 — read-only package content
+- `.unity-disabled .appui-icon` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Icon.uss:14 — read-only package content
+- `.unity-disabled.appui-icon` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Icon.uss:14 — read-only package content
+- `.appui-rectfield__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/RectField.uss:25 — read-only package content
+- `.unity-scroller` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:2 — read-only package content
+- `.unity-repeat-button` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:6 — read-only package content
+- `.appui--ltr .unity-scroll-view__content-and-vertical-scroll-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:10 — read-only package content
+- `.appui--rtl .unity-scroll-view__content-and-vertical-scroll-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:14 — read-only package content
+- `.unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:18 — read-only package content
+- `.unity-scroller--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:22 — read-only package content
+- `.unity-scroller > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:26 — read-only package content
+- `.unity-scroller--vertical > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:30 — read-only package content
+- `.unity-scroller--horizontal > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:35 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:40 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:44 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:44 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:49 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:54 — read-only package content
+- `.unity-scroller--vertical .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:60 — read-only package content
+- `.unity-scroller--horizontal .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:64 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:68 — read-only package content
+- `.unity-scroller .unity-base-slider__input:focus:enabled .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:72 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger:active:enabled .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:72 — read-only package content
+- `.unity-scroller .unity-base-slider__input:focus:enabled .unity-base-slider__dragger:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:77 — read-only package content
+- `.unity-scroller .unity-base-slider__input:disabled .unity-base-slider__dragger:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:81 — read-only package content
+- `.unity-scroller--vertical .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:85 — read-only package content
+- `.unity-scroller--horizontal .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:90 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:11 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:15 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:19 — read-only package content
+- `.appui-splitview .unity-two-pane-split-view__dragline--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:23 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:29 — read-only package content
+- `.appui-splitview .unity-two-pane-split-view__dragline--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:33 — read-only package content
+- `.appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:39 — read-only package content
+- `.appui--ltr .appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:45 — read-only package content
+- `.appui--rtl .appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:54 — read-only package content
+- `.appui-tabs .unity-scroll-view__content-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Tabs.uss:34 — read-only package content
+- `.unity-disabled.appui-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled .appui-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled.appui-localized-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled .appui-localized-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.appui-textarea .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextArea.uss:29 — read-only package content
+- `.appui-textfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextField.uss:93 — read-only package content
+- `.appui--rtl .appui-textfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextField.uss:98 — read-only package content
+- `.appui-vector2field__container > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector2Field.uss:18 — read-only package content
+- `.appui-vector3field__container > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector3Field.uss:18 — read-only package content
+- `.appui-vector4field__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector4Field.uss:25 — read-only package content
+- `.unity-editor` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Cursors.uss:47 — read-only package content
+- `.appui-thread__replies .unity-scroll-view__content-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Thread.uss:63 — read-only package content
+- `.appui-reaction-picker__grid .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:20 — read-only package content
+- `.appui--rtl .appui-reaction-picker__grid .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:28 — read-only package content
+- `.appui-reaction-picker__grid .unity-scroll-view__content-viewport` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:33 — read-only package content
+- `.unity-hidden` — Packages/com.unity.dt.app-ui/PackageResources/Styles/App UI.uss:92 — read-only package content
+
+## Packages/com.unity.dt.app-ui/PackageResources/Styles/Themes/App UI - Dark - Small.tss
+- `.unity-disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:2 — read-only package content
+- `.unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field__input:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:hover > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:hover:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:focus:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-text-field` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:18 — read-only package content
+- `.unity-text-field.appui-text-cursor--transparent` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:22 — read-only package content
+- `.unity-base-text-field__input--placeholder` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:26 — read-only package content
+- `.unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:30 — read-only package content
+- `.unity-base-text-field__input > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:30 — read-only package content
+- `.unity-base-text-field__input:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:36 — read-only package content
+- `.unity-base-text-field__input:disabled > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:36 — read-only package content
+- `.unity-text-element__selectable` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:42 — read-only package content
+- `.unity-collection-view__item` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:46 — read-only package content
+- `.appui .unity-collection-view__item:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:50 — read-only package content
+- `.unity-collection-view__item--selected:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:55 — read-only package content
+- `.unity-collection-view:focus .unity-collection-view__item--selected` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:60 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:77 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:86 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:95 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:95 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:105 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:114 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:123 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:123 — read-only package content
+- `.appui--ltr .appui-actiongroup .appui-actiongroup__item.unity-first-child.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:142 — read-only package content
+- `.appui--rtl .appui-actiongroup .appui-actiongroup__item.unity-first-child.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:142 — read-only package content
+- `.appui-boundsfield__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/BoundsField.uss:25 — read-only package content
+- `.appui-button--quiet.unity-disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Button.uss:262 — read-only package content
+- `.appui-colorwheel.unity-disabled .appui-colorwheel__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:74 — read-only package content
+- `.appui-colorwheel.unity-disabled:hover .appui-colorwheel__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:83 — read-only package content
+- `.appui-svsquare.unity-disabled .appui-svsquare__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:149 — read-only package content
+- `.appui-svsquare.unity-disabled:hover .appui-svsquare__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:155 — read-only package content
+- `.appui-date-field__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DateField.uss:52 — read-only package content
+- `.appui-date-field__input > .unity-text-field__input > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DateField.uss:57 — read-only package content
+- `.appui-dropzone--acceptdrag .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:87 — read-only package content
+- `.appui-dropzone--acceptdrag:hover .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:91 — read-only package content
+- `.appui-dropzone--acceptdrag.is-hovered .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:91 — read-only package content
+- `.appui-dropzone--rejectdrag .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:96 — read-only package content
+- `.appui-dropzone--rejectdrag:hover .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:100 — read-only package content
+- `.appui-dropzone--rejectdrag.is-hovered .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:100 — read-only package content
+- `.appui-fab.appui-fab--accent *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/FAB.uss:19 — read-only package content
+- `.appui-numericalfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/NumericalField.uss:89 — read-only package content
+- `.appui--rtl .appui-numericalfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/NumericalField.uss:94 — read-only package content
+- `.appui-grid-view .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/GridView.uss:72 — read-only package content
+- `.appui--rtl .appui-grid-view .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/GridView.uss:77 — read-only package content
+- `.unity-disabled.appui-heading` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Heading.uss:60 — read-only package content
+- `.unity-disabled .appui-heading` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Heading.uss:60 — read-only package content
+- `.unity-disabled .appui-icon` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Icon.uss:14 — read-only package content
+- `.unity-disabled.appui-icon` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Icon.uss:14 — read-only package content
+- `.appui-rectfield__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/RectField.uss:25 — read-only package content
+- `.unity-scroller` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:2 — read-only package content
+- `.unity-repeat-button` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:6 — read-only package content
+- `.appui--ltr .unity-scroll-view__content-and-vertical-scroll-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:10 — read-only package content
+- `.appui--rtl .unity-scroll-view__content-and-vertical-scroll-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:14 — read-only package content
+- `.unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:18 — read-only package content
+- `.unity-scroller--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:22 — read-only package content
+- `.unity-scroller > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:26 — read-only package content
+- `.unity-scroller--vertical > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:30 — read-only package content
+- `.unity-scroller--horizontal > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:35 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:40 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:44 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:44 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:49 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:54 — read-only package content
+- `.unity-scroller--vertical .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:60 — read-only package content
+- `.unity-scroller--horizontal .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:64 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:68 — read-only package content
+- `.unity-scroller .unity-base-slider__input:focus:enabled .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:72 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger:active:enabled .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:72 — read-only package content
+- `.unity-scroller .unity-base-slider__input:focus:enabled .unity-base-slider__dragger:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:77 — read-only package content
+- `.unity-scroller .unity-base-slider__input:disabled .unity-base-slider__dragger:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:81 — read-only package content
+- `.unity-scroller--vertical .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:85 — read-only package content
+- `.unity-scroller--horizontal .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:90 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:11 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:15 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:19 — read-only package content
+- `.appui-splitview .unity-two-pane-split-view__dragline--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:23 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:29 — read-only package content
+- `.appui-splitview .unity-two-pane-split-view__dragline--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:33 — read-only package content
+- `.appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:39 — read-only package content
+- `.appui--ltr .appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:45 — read-only package content
+- `.appui--rtl .appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:54 — read-only package content
+- `.appui-tabs .unity-scroll-view__content-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Tabs.uss:34 — read-only package content
+- `.unity-disabled.appui-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled .appui-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled.appui-localized-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled .appui-localized-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.appui-textarea .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextArea.uss:29 — read-only package content
+- `.appui-textfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextField.uss:93 — read-only package content
+- `.appui--rtl .appui-textfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextField.uss:98 — read-only package content
+- `.appui-vector2field__container > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector2Field.uss:18 — read-only package content
+- `.appui-vector3field__container > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector3Field.uss:18 — read-only package content
+- `.appui-vector4field__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector4Field.uss:25 — read-only package content
+- `.unity-editor` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Cursors.uss:47 — read-only package content
+- `.appui-thread__replies .unity-scroll-view__content-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Thread.uss:63 — read-only package content
+- `.appui-reaction-picker__grid .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:20 — read-only package content
+- `.appui--rtl .appui-reaction-picker__grid .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:28 — read-only package content
+- `.appui-reaction-picker__grid .unity-scroll-view__content-viewport` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:33 — read-only package content
+- `.unity-hidden` — Packages/com.unity.dt.app-ui/PackageResources/Styles/App UI.uss:92 — read-only package content
+
+## Packages/com.unity.dt.app-ui/PackageResources/Styles/Themes/App UI - Editor Dark - Large.tss
+- `.unity-disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:2 — read-only package content
+- `.unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field__input:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:hover > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:hover:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:focus:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-text-field` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:18 — read-only package content
+- `.unity-text-field.appui-text-cursor--transparent` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:22 — read-only package content
+- `.unity-base-text-field__input--placeholder` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:26 — read-only package content
+- `.unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:30 — read-only package content
+- `.unity-base-text-field__input > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:30 — read-only package content
+- `.unity-base-text-field__input:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:36 — read-only package content
+- `.unity-base-text-field__input:disabled > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:36 — read-only package content
+- `.unity-text-element__selectable` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:42 — read-only package content
+- `.unity-collection-view__item` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:46 — read-only package content
+- `.appui .unity-collection-view__item:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:50 — read-only package content
+- `.unity-collection-view__item--selected:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:55 — read-only package content
+- `.unity-collection-view:focus .unity-collection-view__item--selected` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:60 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:77 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:86 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:95 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:95 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:105 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:114 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:123 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:123 — read-only package content
+- `.appui--ltr .appui-actiongroup .appui-actiongroup__item.unity-first-child.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:142 — read-only package content
+- `.appui--rtl .appui-actiongroup .appui-actiongroup__item.unity-first-child.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:142 — read-only package content
+- `.appui-boundsfield__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/BoundsField.uss:25 — read-only package content
+- `.appui-button--quiet.unity-disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Button.uss:262 — read-only package content
+- `.appui-colorwheel.unity-disabled .appui-colorwheel__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:74 — read-only package content
+- `.appui-colorwheel.unity-disabled:hover .appui-colorwheel__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:83 — read-only package content
+- `.appui-svsquare.unity-disabled .appui-svsquare__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:149 — read-only package content
+- `.appui-svsquare.unity-disabled:hover .appui-svsquare__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:155 — read-only package content
+- `.appui-date-field__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DateField.uss:52 — read-only package content
+- `.appui-date-field__input > .unity-text-field__input > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DateField.uss:57 — read-only package content
+- `.appui-dropzone--acceptdrag .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:87 — read-only package content
+- `.appui-dropzone--acceptdrag:hover .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:91 — read-only package content
+- `.appui-dropzone--acceptdrag.is-hovered .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:91 — read-only package content
+- `.appui-dropzone--rejectdrag .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:96 — read-only package content
+- `.appui-dropzone--rejectdrag:hover .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:100 — read-only package content
+- `.appui-dropzone--rejectdrag.is-hovered .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:100 — read-only package content
+- `.appui-fab.appui-fab--accent *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/FAB.uss:19 — read-only package content
+- `.appui-numericalfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/NumericalField.uss:89 — read-only package content
+- `.appui--rtl .appui-numericalfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/NumericalField.uss:94 — read-only package content
+- `.appui-grid-view .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/GridView.uss:72 — read-only package content
+- `.appui--rtl .appui-grid-view .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/GridView.uss:77 — read-only package content
+- `.unity-disabled.appui-heading` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Heading.uss:60 — read-only package content
+- `.unity-disabled .appui-heading` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Heading.uss:60 — read-only package content
+- `.unity-disabled .appui-icon` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Icon.uss:14 — read-only package content
+- `.unity-disabled.appui-icon` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Icon.uss:14 — read-only package content
+- `.appui-rectfield__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/RectField.uss:25 — read-only package content
+- `.unity-scroller` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:2 — read-only package content
+- `.unity-repeat-button` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:6 — read-only package content
+- `.appui--ltr .unity-scroll-view__content-and-vertical-scroll-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:10 — read-only package content
+- `.appui--rtl .unity-scroll-view__content-and-vertical-scroll-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:14 — read-only package content
+- `.unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:18 — read-only package content
+- `.unity-scroller--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:22 — read-only package content
+- `.unity-scroller > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:26 — read-only package content
+- `.unity-scroller--vertical > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:30 — read-only package content
+- `.unity-scroller--horizontal > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:35 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:40 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:44 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:44 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:49 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:54 — read-only package content
+- `.unity-scroller--vertical .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:60 — read-only package content
+- `.unity-scroller--horizontal .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:64 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:68 — read-only package content
+- `.unity-scroller .unity-base-slider__input:focus:enabled .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:72 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger:active:enabled .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:72 — read-only package content
+- `.unity-scroller .unity-base-slider__input:focus:enabled .unity-base-slider__dragger:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:77 — read-only package content
+- `.unity-scroller .unity-base-slider__input:disabled .unity-base-slider__dragger:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:81 — read-only package content
+- `.unity-scroller--vertical .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:85 — read-only package content
+- `.unity-scroller--horizontal .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:90 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:11 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:15 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:19 — read-only package content
+- `.appui-splitview .unity-two-pane-split-view__dragline--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:23 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:29 — read-only package content
+- `.appui-splitview .unity-two-pane-split-view__dragline--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:33 — read-only package content
+- `.appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:39 — read-only package content
+- `.appui--ltr .appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:45 — read-only package content
+- `.appui--rtl .appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:54 — read-only package content
+- `.appui-tabs .unity-scroll-view__content-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Tabs.uss:34 — read-only package content
+- `.unity-disabled.appui-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled .appui-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled.appui-localized-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled .appui-localized-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.appui-textarea .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextArea.uss:29 — read-only package content
+- `.appui-textfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextField.uss:93 — read-only package content
+- `.appui--rtl .appui-textfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextField.uss:98 — read-only package content
+- `.appui-vector2field__container > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector2Field.uss:18 — read-only package content
+- `.appui-vector3field__container > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector3Field.uss:18 — read-only package content
+- `.appui-vector4field__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector4Field.uss:25 — read-only package content
+- `.unity-editor` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Cursors.uss:47 — read-only package content
+- `.appui-thread__replies .unity-scroll-view__content-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Thread.uss:63 — read-only package content
+- `.appui-reaction-picker__grid .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:20 — read-only package content
+- `.appui--rtl .appui-reaction-picker__grid .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:28 — read-only package content
+- `.appui-reaction-picker__grid .unity-scroll-view__content-viewport` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:33 — read-only package content
+- `.unity-hidden` — Packages/com.unity.dt.app-ui/PackageResources/Styles/App UI.uss:92 — read-only package content
+
+## Packages/com.unity.dt.app-ui/PackageResources/Styles/Themes/App UI - Editor Dark - Medium.tss
+- `.unity-disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:2 — read-only package content
+- `.unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field__input:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:hover > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:hover:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:focus:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-text-field` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:18 — read-only package content
+- `.unity-text-field.appui-text-cursor--transparent` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:22 — read-only package content
+- `.unity-base-text-field__input--placeholder` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:26 — read-only package content
+- `.unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:30 — read-only package content
+- `.unity-base-text-field__input > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:30 — read-only package content
+- `.unity-base-text-field__input:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:36 — read-only package content
+- `.unity-base-text-field__input:disabled > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:36 — read-only package content
+- `.unity-text-element__selectable` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:42 — read-only package content
+- `.unity-collection-view__item` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:46 — read-only package content
+- `.appui .unity-collection-view__item:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:50 — read-only package content
+- `.unity-collection-view__item--selected:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:55 — read-only package content
+- `.unity-collection-view:focus .unity-collection-view__item--selected` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:60 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:77 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:86 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:95 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:95 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:105 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:114 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:123 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:123 — read-only package content
+- `.appui--ltr .appui-actiongroup .appui-actiongroup__item.unity-first-child.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:142 — read-only package content
+- `.appui--rtl .appui-actiongroup .appui-actiongroup__item.unity-first-child.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:142 — read-only package content
+- `.appui-boundsfield__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/BoundsField.uss:25 — read-only package content
+- `.appui-button--quiet.unity-disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Button.uss:262 — read-only package content
+- `.appui-colorwheel.unity-disabled .appui-colorwheel__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:74 — read-only package content
+- `.appui-colorwheel.unity-disabled:hover .appui-colorwheel__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:83 — read-only package content
+- `.appui-svsquare.unity-disabled .appui-svsquare__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:149 — read-only package content
+- `.appui-svsquare.unity-disabled:hover .appui-svsquare__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:155 — read-only package content
+- `.appui-date-field__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DateField.uss:52 — read-only package content
+- `.appui-date-field__input > .unity-text-field__input > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DateField.uss:57 — read-only package content
+- `.appui-dropzone--acceptdrag .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:87 — read-only package content
+- `.appui-dropzone--acceptdrag:hover .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:91 — read-only package content
+- `.appui-dropzone--acceptdrag.is-hovered .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:91 — read-only package content
+- `.appui-dropzone--rejectdrag .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:96 — read-only package content
+- `.appui-dropzone--rejectdrag:hover .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:100 — read-only package content
+- `.appui-dropzone--rejectdrag.is-hovered .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:100 — read-only package content
+- `.appui-fab.appui-fab--accent *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/FAB.uss:19 — read-only package content
+- `.appui-numericalfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/NumericalField.uss:89 — read-only package content
+- `.appui--rtl .appui-numericalfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/NumericalField.uss:94 — read-only package content
+- `.appui-grid-view .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/GridView.uss:72 — read-only package content
+- `.appui--rtl .appui-grid-view .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/GridView.uss:77 — read-only package content
+- `.unity-disabled.appui-heading` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Heading.uss:60 — read-only package content
+- `.unity-disabled .appui-heading` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Heading.uss:60 — read-only package content
+- `.unity-disabled .appui-icon` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Icon.uss:14 — read-only package content
+- `.unity-disabled.appui-icon` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Icon.uss:14 — read-only package content
+- `.appui-rectfield__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/RectField.uss:25 — read-only package content
+- `.unity-scroller` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:2 — read-only package content
+- `.unity-repeat-button` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:6 — read-only package content
+- `.appui--ltr .unity-scroll-view__content-and-vertical-scroll-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:10 — read-only package content
+- `.appui--rtl .unity-scroll-view__content-and-vertical-scroll-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:14 — read-only package content
+- `.unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:18 — read-only package content
+- `.unity-scroller--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:22 — read-only package content
+- `.unity-scroller > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:26 — read-only package content
+- `.unity-scroller--vertical > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:30 — read-only package content
+- `.unity-scroller--horizontal > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:35 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:40 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:44 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:44 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:49 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:54 — read-only package content
+- `.unity-scroller--vertical .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:60 — read-only package content
+- `.unity-scroller--horizontal .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:64 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:68 — read-only package content
+- `.unity-scroller .unity-base-slider__input:focus:enabled .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:72 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger:active:enabled .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:72 — read-only package content
+- `.unity-scroller .unity-base-slider__input:focus:enabled .unity-base-slider__dragger:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:77 — read-only package content
+- `.unity-scroller .unity-base-slider__input:disabled .unity-base-slider__dragger:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:81 — read-only package content
+- `.unity-scroller--vertical .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:85 — read-only package content
+- `.unity-scroller--horizontal .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:90 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:11 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:15 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:19 — read-only package content
+- `.appui-splitview .unity-two-pane-split-view__dragline--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:23 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:29 — read-only package content
+- `.appui-splitview .unity-two-pane-split-view__dragline--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:33 — read-only package content
+- `.appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:39 — read-only package content
+- `.appui--ltr .appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:45 — read-only package content
+- `.appui--rtl .appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:54 — read-only package content
+- `.appui-tabs .unity-scroll-view__content-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Tabs.uss:34 — read-only package content
+- `.unity-disabled.appui-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled .appui-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled.appui-localized-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled .appui-localized-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.appui-textarea .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextArea.uss:29 — read-only package content
+- `.appui-textfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextField.uss:93 — read-only package content
+- `.appui--rtl .appui-textfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextField.uss:98 — read-only package content
+- `.appui-vector2field__container > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector2Field.uss:18 — read-only package content
+- `.appui-vector3field__container > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector3Field.uss:18 — read-only package content
+- `.appui-vector4field__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector4Field.uss:25 — read-only package content
+- `.unity-editor` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Cursors.uss:47 — read-only package content
+- `.appui-thread__replies .unity-scroll-view__content-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Thread.uss:63 — read-only package content
+- `.appui-reaction-picker__grid .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:20 — read-only package content
+- `.appui--rtl .appui-reaction-picker__grid .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:28 — read-only package content
+- `.appui-reaction-picker__grid .unity-scroll-view__content-viewport` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:33 — read-only package content
+- `.unity-hidden` — Packages/com.unity.dt.app-ui/PackageResources/Styles/App UI.uss:92 — read-only package content
+
+## Packages/com.unity.dt.app-ui/PackageResources/Styles/Themes/App UI - Editor Dark - Small.tss
+- `.unity-disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:2 — read-only package content
+- `.unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field__input:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:hover > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:hover:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:focus:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-text-field` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:18 — read-only package content
+- `.unity-text-field.appui-text-cursor--transparent` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:22 — read-only package content
+- `.unity-base-text-field__input--placeholder` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:26 — read-only package content
+- `.unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:30 — read-only package content
+- `.unity-base-text-field__input > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:30 — read-only package content
+- `.unity-base-text-field__input:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:36 — read-only package content
+- `.unity-base-text-field__input:disabled > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:36 — read-only package content
+- `.unity-text-element__selectable` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:42 — read-only package content
+- `.unity-collection-view__item` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:46 — read-only package content
+- `.appui .unity-collection-view__item:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:50 — read-only package content
+- `.unity-collection-view__item--selected:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:55 — read-only package content
+- `.unity-collection-view:focus .unity-collection-view__item--selected` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:60 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:77 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:86 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:95 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:95 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:105 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:114 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:123 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:123 — read-only package content
+- `.appui--ltr .appui-actiongroup .appui-actiongroup__item.unity-first-child.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:142 — read-only package content
+- `.appui--rtl .appui-actiongroup .appui-actiongroup__item.unity-first-child.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:142 — read-only package content
+- `.appui-boundsfield__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/BoundsField.uss:25 — read-only package content
+- `.appui-button--quiet.unity-disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Button.uss:262 — read-only package content
+- `.appui-colorwheel.unity-disabled .appui-colorwheel__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:74 — read-only package content
+- `.appui-colorwheel.unity-disabled:hover .appui-colorwheel__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:83 — read-only package content
+- `.appui-svsquare.unity-disabled .appui-svsquare__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:149 — read-only package content
+- `.appui-svsquare.unity-disabled:hover .appui-svsquare__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:155 — read-only package content
+- `.appui-date-field__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DateField.uss:52 — read-only package content
+- `.appui-date-field__input > .unity-text-field__input > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DateField.uss:57 — read-only package content
+- `.appui-dropzone--acceptdrag .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:87 — read-only package content
+- `.appui-dropzone--acceptdrag:hover .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:91 — read-only package content
+- `.appui-dropzone--acceptdrag.is-hovered .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:91 — read-only package content
+- `.appui-dropzone--rejectdrag .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:96 — read-only package content
+- `.appui-dropzone--rejectdrag:hover .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:100 — read-only package content
+- `.appui-dropzone--rejectdrag.is-hovered .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:100 — read-only package content
+- `.appui-fab.appui-fab--accent *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/FAB.uss:19 — read-only package content
+- `.appui-numericalfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/NumericalField.uss:89 — read-only package content
+- `.appui--rtl .appui-numericalfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/NumericalField.uss:94 — read-only package content
+- `.appui-grid-view .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/GridView.uss:72 — read-only package content
+- `.appui--rtl .appui-grid-view .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/GridView.uss:77 — read-only package content
+- `.unity-disabled.appui-heading` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Heading.uss:60 — read-only package content
+- `.unity-disabled .appui-heading` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Heading.uss:60 — read-only package content
+- `.unity-disabled .appui-icon` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Icon.uss:14 — read-only package content
+- `.unity-disabled.appui-icon` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Icon.uss:14 — read-only package content
+- `.appui-rectfield__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/RectField.uss:25 — read-only package content
+- `.unity-scroller` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:2 — read-only package content
+- `.unity-repeat-button` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:6 — read-only package content
+- `.appui--ltr .unity-scroll-view__content-and-vertical-scroll-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:10 — read-only package content
+- `.appui--rtl .unity-scroll-view__content-and-vertical-scroll-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:14 — read-only package content
+- `.unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:18 — read-only package content
+- `.unity-scroller--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:22 — read-only package content
+- `.unity-scroller > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:26 — read-only package content
+- `.unity-scroller--vertical > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:30 — read-only package content
+- `.unity-scroller--horizontal > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:35 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:40 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:44 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:44 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:49 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:54 — read-only package content
+- `.unity-scroller--vertical .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:60 — read-only package content
+- `.unity-scroller--horizontal .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:64 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:68 — read-only package content
+- `.unity-scroller .unity-base-slider__input:focus:enabled .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:72 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger:active:enabled .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:72 — read-only package content
+- `.unity-scroller .unity-base-slider__input:focus:enabled .unity-base-slider__dragger:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:77 — read-only package content
+- `.unity-scroller .unity-base-slider__input:disabled .unity-base-slider__dragger:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:81 — read-only package content
+- `.unity-scroller--vertical .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:85 — read-only package content
+- `.unity-scroller--horizontal .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:90 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:11 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:15 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:19 — read-only package content
+- `.appui-splitview .unity-two-pane-split-view__dragline--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:23 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:29 — read-only package content
+- `.appui-splitview .unity-two-pane-split-view__dragline--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:33 — read-only package content
+- `.appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:39 — read-only package content
+- `.appui--ltr .appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:45 — read-only package content
+- `.appui--rtl .appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:54 — read-only package content
+- `.appui-tabs .unity-scroll-view__content-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Tabs.uss:34 — read-only package content
+- `.unity-disabled.appui-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled .appui-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled.appui-localized-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled .appui-localized-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.appui-textarea .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextArea.uss:29 — read-only package content
+- `.appui-textfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextField.uss:93 — read-only package content
+- `.appui--rtl .appui-textfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextField.uss:98 — read-only package content
+- `.appui-vector2field__container > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector2Field.uss:18 — read-only package content
+- `.appui-vector3field__container > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector3Field.uss:18 — read-only package content
+- `.appui-vector4field__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector4Field.uss:25 — read-only package content
+- `.unity-editor` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Cursors.uss:47 — read-only package content
+- `.appui-thread__replies .unity-scroll-view__content-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Thread.uss:63 — read-only package content
+- `.appui-reaction-picker__grid .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:20 — read-only package content
+- `.appui--rtl .appui-reaction-picker__grid .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:28 — read-only package content
+- `.appui-reaction-picker__grid .unity-scroll-view__content-viewport` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:33 — read-only package content
+- `.unity-hidden` — Packages/com.unity.dt.app-ui/PackageResources/Styles/App UI.uss:92 — read-only package content
+
+## Packages/com.unity.dt.app-ui/PackageResources/Styles/Themes/App UI - Editor Light - Large.tss
+- `.unity-disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:2 — read-only package content
+- `.unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field__input:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:hover > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:hover:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:focus:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-text-field` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:18 — read-only package content
+- `.unity-text-field.appui-text-cursor--transparent` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:22 — read-only package content
+- `.unity-base-text-field__input--placeholder` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:26 — read-only package content
+- `.unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:30 — read-only package content
+- `.unity-base-text-field__input > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:30 — read-only package content
+- `.unity-base-text-field__input:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:36 — read-only package content
+- `.unity-base-text-field__input:disabled > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:36 — read-only package content
+- `.unity-text-element__selectable` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:42 — read-only package content
+- `.unity-collection-view__item` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:46 — read-only package content
+- `.appui .unity-collection-view__item:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:50 — read-only package content
+- `.unity-collection-view__item--selected:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:55 — read-only package content
+- `.unity-collection-view:focus .unity-collection-view__item--selected` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:60 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:77 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:86 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:95 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:95 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:105 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:114 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:123 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:123 — read-only package content
+- `.appui--ltr .appui-actiongroup .appui-actiongroup__item.unity-first-child.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:142 — read-only package content
+- `.appui--rtl .appui-actiongroup .appui-actiongroup__item.unity-first-child.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:142 — read-only package content
+- `.appui-boundsfield__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/BoundsField.uss:25 — read-only package content
+- `.appui-button--quiet.unity-disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Button.uss:262 — read-only package content
+- `.appui-colorwheel.unity-disabled .appui-colorwheel__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:74 — read-only package content
+- `.appui-colorwheel.unity-disabled:hover .appui-colorwheel__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:83 — read-only package content
+- `.appui-svsquare.unity-disabled .appui-svsquare__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:149 — read-only package content
+- `.appui-svsquare.unity-disabled:hover .appui-svsquare__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:155 — read-only package content
+- `.appui-date-field__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DateField.uss:52 — read-only package content
+- `.appui-date-field__input > .unity-text-field__input > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DateField.uss:57 — read-only package content
+- `.appui-dropzone--acceptdrag .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:87 — read-only package content
+- `.appui-dropzone--acceptdrag:hover .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:91 — read-only package content
+- `.appui-dropzone--acceptdrag.is-hovered .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:91 — read-only package content
+- `.appui-dropzone--rejectdrag .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:96 — read-only package content
+- `.appui-dropzone--rejectdrag:hover .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:100 — read-only package content
+- `.appui-dropzone--rejectdrag.is-hovered .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:100 — read-only package content
+- `.appui-fab.appui-fab--accent *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/FAB.uss:19 — read-only package content
+- `.appui-numericalfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/NumericalField.uss:89 — read-only package content
+- `.appui--rtl .appui-numericalfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/NumericalField.uss:94 — read-only package content
+- `.appui-grid-view .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/GridView.uss:72 — read-only package content
+- `.appui--rtl .appui-grid-view .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/GridView.uss:77 — read-only package content
+- `.unity-disabled.appui-heading` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Heading.uss:60 — read-only package content
+- `.unity-disabled .appui-heading` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Heading.uss:60 — read-only package content
+- `.unity-disabled .appui-icon` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Icon.uss:14 — read-only package content
+- `.unity-disabled.appui-icon` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Icon.uss:14 — read-only package content
+- `.appui-rectfield__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/RectField.uss:25 — read-only package content
+- `.unity-scroller` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:2 — read-only package content
+- `.unity-repeat-button` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:6 — read-only package content
+- `.appui--ltr .unity-scroll-view__content-and-vertical-scroll-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:10 — read-only package content
+- `.appui--rtl .unity-scroll-view__content-and-vertical-scroll-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:14 — read-only package content
+- `.unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:18 — read-only package content
+- `.unity-scroller--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:22 — read-only package content
+- `.unity-scroller > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:26 — read-only package content
+- `.unity-scroller--vertical > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:30 — read-only package content
+- `.unity-scroller--horizontal > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:35 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:40 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:44 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:44 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:49 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:54 — read-only package content
+- `.unity-scroller--vertical .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:60 — read-only package content
+- `.unity-scroller--horizontal .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:64 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:68 — read-only package content
+- `.unity-scroller .unity-base-slider__input:focus:enabled .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:72 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger:active:enabled .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:72 — read-only package content
+- `.unity-scroller .unity-base-slider__input:focus:enabled .unity-base-slider__dragger:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:77 — read-only package content
+- `.unity-scroller .unity-base-slider__input:disabled .unity-base-slider__dragger:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:81 — read-only package content
+- `.unity-scroller--vertical .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:85 — read-only package content
+- `.unity-scroller--horizontal .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:90 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:11 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:15 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:19 — read-only package content
+- `.appui-splitview .unity-two-pane-split-view__dragline--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:23 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:29 — read-only package content
+- `.appui-splitview .unity-two-pane-split-view__dragline--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:33 — read-only package content
+- `.appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:39 — read-only package content
+- `.appui--ltr .appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:45 — read-only package content
+- `.appui--rtl .appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:54 — read-only package content
+- `.appui-tabs .unity-scroll-view__content-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Tabs.uss:34 — read-only package content
+- `.unity-disabled.appui-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled .appui-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled.appui-localized-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled .appui-localized-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.appui-textarea .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextArea.uss:29 — read-only package content
+- `.appui-textfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextField.uss:93 — read-only package content
+- `.appui--rtl .appui-textfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextField.uss:98 — read-only package content
+- `.appui-vector2field__container > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector2Field.uss:18 — read-only package content
+- `.appui-vector3field__container > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector3Field.uss:18 — read-only package content
+- `.appui-vector4field__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector4Field.uss:25 — read-only package content
+- `.unity-editor` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Cursors.uss:47 — read-only package content
+- `.appui-thread__replies .unity-scroll-view__content-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Thread.uss:63 — read-only package content
+- `.appui-reaction-picker__grid .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:20 — read-only package content
+- `.appui--rtl .appui-reaction-picker__grid .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:28 — read-only package content
+- `.appui-reaction-picker__grid .unity-scroll-view__content-viewport` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:33 — read-only package content
+- `.unity-hidden` — Packages/com.unity.dt.app-ui/PackageResources/Styles/App UI.uss:92 — read-only package content
+
+## Packages/com.unity.dt.app-ui/PackageResources/Styles/Themes/App UI - Editor Light - Medium.tss
+- `.unity-disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:2 — read-only package content
+- `.unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field__input:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:hover > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:hover:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:focus:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-text-field` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:18 — read-only package content
+- `.unity-text-field.appui-text-cursor--transparent` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:22 — read-only package content
+- `.unity-base-text-field__input--placeholder` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:26 — read-only package content
+- `.unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:30 — read-only package content
+- `.unity-base-text-field__input > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:30 — read-only package content
+- `.unity-base-text-field__input:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:36 — read-only package content
+- `.unity-base-text-field__input:disabled > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:36 — read-only package content
+- `.unity-text-element__selectable` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:42 — read-only package content
+- `.unity-collection-view__item` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:46 — read-only package content
+- `.appui .unity-collection-view__item:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:50 — read-only package content
+- `.unity-collection-view__item--selected:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:55 — read-only package content
+- `.unity-collection-view:focus .unity-collection-view__item--selected` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:60 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:77 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:86 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:95 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:95 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:105 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:114 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:123 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:123 — read-only package content
+- `.appui--ltr .appui-actiongroup .appui-actiongroup__item.unity-first-child.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:142 — read-only package content
+- `.appui--rtl .appui-actiongroup .appui-actiongroup__item.unity-first-child.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:142 — read-only package content
+- `.appui-boundsfield__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/BoundsField.uss:25 — read-only package content
+- `.appui-button--quiet.unity-disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Button.uss:262 — read-only package content
+- `.appui-colorwheel.unity-disabled .appui-colorwheel__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:74 — read-only package content
+- `.appui-colorwheel.unity-disabled:hover .appui-colorwheel__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:83 — read-only package content
+- `.appui-svsquare.unity-disabled .appui-svsquare__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:149 — read-only package content
+- `.appui-svsquare.unity-disabled:hover .appui-svsquare__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:155 — read-only package content
+- `.appui-date-field__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DateField.uss:52 — read-only package content
+- `.appui-date-field__input > .unity-text-field__input > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DateField.uss:57 — read-only package content
+- `.appui-dropzone--acceptdrag .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:87 — read-only package content
+- `.appui-dropzone--acceptdrag:hover .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:91 — read-only package content
+- `.appui-dropzone--acceptdrag.is-hovered .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:91 — read-only package content
+- `.appui-dropzone--rejectdrag .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:96 — read-only package content
+- `.appui-dropzone--rejectdrag:hover .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:100 — read-only package content
+- `.appui-dropzone--rejectdrag.is-hovered .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:100 — read-only package content
+- `.appui-fab.appui-fab--accent *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/FAB.uss:19 — read-only package content
+- `.appui-numericalfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/NumericalField.uss:89 — read-only package content
+- `.appui--rtl .appui-numericalfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/NumericalField.uss:94 — read-only package content
+- `.appui-grid-view .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/GridView.uss:72 — read-only package content
+- `.appui--rtl .appui-grid-view .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/GridView.uss:77 — read-only package content
+- `.unity-disabled.appui-heading` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Heading.uss:60 — read-only package content
+- `.unity-disabled .appui-heading` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Heading.uss:60 — read-only package content
+- `.unity-disabled .appui-icon` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Icon.uss:14 — read-only package content
+- `.unity-disabled.appui-icon` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Icon.uss:14 — read-only package content
+- `.appui-rectfield__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/RectField.uss:25 — read-only package content
+- `.unity-scroller` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:2 — read-only package content
+- `.unity-repeat-button` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:6 — read-only package content
+- `.appui--ltr .unity-scroll-view__content-and-vertical-scroll-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:10 — read-only package content
+- `.appui--rtl .unity-scroll-view__content-and-vertical-scroll-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:14 — read-only package content
+- `.unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:18 — read-only package content
+- `.unity-scroller--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:22 — read-only package content
+- `.unity-scroller > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:26 — read-only package content
+- `.unity-scroller--vertical > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:30 — read-only package content
+- `.unity-scroller--horizontal > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:35 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:40 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:44 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:44 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:49 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:54 — read-only package content
+- `.unity-scroller--vertical .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:60 — read-only package content
+- `.unity-scroller--horizontal .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:64 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:68 — read-only package content
+- `.unity-scroller .unity-base-slider__input:focus:enabled .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:72 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger:active:enabled .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:72 — read-only package content
+- `.unity-scroller .unity-base-slider__input:focus:enabled .unity-base-slider__dragger:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:77 — read-only package content
+- `.unity-scroller .unity-base-slider__input:disabled .unity-base-slider__dragger:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:81 — read-only package content
+- `.unity-scroller--vertical .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:85 — read-only package content
+- `.unity-scroller--horizontal .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:90 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:11 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:15 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:19 — read-only package content
+- `.appui-splitview .unity-two-pane-split-view__dragline--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:23 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:29 — read-only package content
+- `.appui-splitview .unity-two-pane-split-view__dragline--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:33 — read-only package content
+- `.appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:39 — read-only package content
+- `.appui--ltr .appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:45 — read-only package content
+- `.appui--rtl .appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:54 — read-only package content
+- `.appui-tabs .unity-scroll-view__content-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Tabs.uss:34 — read-only package content
+- `.unity-disabled.appui-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled .appui-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled.appui-localized-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled .appui-localized-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.appui-textarea .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextArea.uss:29 — read-only package content
+- `.appui-textfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextField.uss:93 — read-only package content
+- `.appui--rtl .appui-textfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextField.uss:98 — read-only package content
+- `.appui-vector2field__container > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector2Field.uss:18 — read-only package content
+- `.appui-vector3field__container > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector3Field.uss:18 — read-only package content
+- `.appui-vector4field__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector4Field.uss:25 — read-only package content
+- `.unity-editor` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Cursors.uss:47 — read-only package content
+- `.appui-thread__replies .unity-scroll-view__content-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Thread.uss:63 — read-only package content
+- `.appui-reaction-picker__grid .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:20 — read-only package content
+- `.appui--rtl .appui-reaction-picker__grid .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:28 — read-only package content
+- `.appui-reaction-picker__grid .unity-scroll-view__content-viewport` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:33 — read-only package content
+- `.unity-hidden` — Packages/com.unity.dt.app-ui/PackageResources/Styles/App UI.uss:92 — read-only package content
+
+## Packages/com.unity.dt.app-ui/PackageResources/Styles/Themes/App UI - Editor Light - Small.tss
+- `.unity-disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:2 — read-only package content
+- `.unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field__input:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:hover > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:hover:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:focus:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-text-field` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:18 — read-only package content
+- `.unity-text-field.appui-text-cursor--transparent` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:22 — read-only package content
+- `.unity-base-text-field__input--placeholder` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:26 — read-only package content
+- `.unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:30 — read-only package content
+- `.unity-base-text-field__input > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:30 — read-only package content
+- `.unity-base-text-field__input:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:36 — read-only package content
+- `.unity-base-text-field__input:disabled > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:36 — read-only package content
+- `.unity-text-element__selectable` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:42 — read-only package content
+- `.unity-collection-view__item` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:46 — read-only package content
+- `.appui .unity-collection-view__item:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:50 — read-only package content
+- `.unity-collection-view__item--selected:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:55 — read-only package content
+- `.unity-collection-view:focus .unity-collection-view__item--selected` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:60 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:77 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:86 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:95 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:95 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:105 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:114 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:123 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:123 — read-only package content
+- `.appui--ltr .appui-actiongroup .appui-actiongroup__item.unity-first-child.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:142 — read-only package content
+- `.appui--rtl .appui-actiongroup .appui-actiongroup__item.unity-first-child.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:142 — read-only package content
+- `.appui-boundsfield__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/BoundsField.uss:25 — read-only package content
+- `.appui-button--quiet.unity-disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Button.uss:262 — read-only package content
+- `.appui-colorwheel.unity-disabled .appui-colorwheel__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:74 — read-only package content
+- `.appui-colorwheel.unity-disabled:hover .appui-colorwheel__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:83 — read-only package content
+- `.appui-svsquare.unity-disabled .appui-svsquare__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:149 — read-only package content
+- `.appui-svsquare.unity-disabled:hover .appui-svsquare__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:155 — read-only package content
+- `.appui-date-field__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DateField.uss:52 — read-only package content
+- `.appui-date-field__input > .unity-text-field__input > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DateField.uss:57 — read-only package content
+- `.appui-dropzone--acceptdrag .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:87 — read-only package content
+- `.appui-dropzone--acceptdrag:hover .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:91 — read-only package content
+- `.appui-dropzone--acceptdrag.is-hovered .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:91 — read-only package content
+- `.appui-dropzone--rejectdrag .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:96 — read-only package content
+- `.appui-dropzone--rejectdrag:hover .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:100 — read-only package content
+- `.appui-dropzone--rejectdrag.is-hovered .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:100 — read-only package content
+- `.appui-fab.appui-fab--accent *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/FAB.uss:19 — read-only package content
+- `.appui-numericalfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/NumericalField.uss:89 — read-only package content
+- `.appui--rtl .appui-numericalfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/NumericalField.uss:94 — read-only package content
+- `.appui-grid-view .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/GridView.uss:72 — read-only package content
+- `.appui--rtl .appui-grid-view .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/GridView.uss:77 — read-only package content
+- `.unity-disabled.appui-heading` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Heading.uss:60 — read-only package content
+- `.unity-disabled .appui-heading` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Heading.uss:60 — read-only package content
+- `.unity-disabled .appui-icon` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Icon.uss:14 — read-only package content
+- `.unity-disabled.appui-icon` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Icon.uss:14 — read-only package content
+- `.appui-rectfield__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/RectField.uss:25 — read-only package content
+- `.unity-scroller` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:2 — read-only package content
+- `.unity-repeat-button` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:6 — read-only package content
+- `.appui--ltr .unity-scroll-view__content-and-vertical-scroll-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:10 — read-only package content
+- `.appui--rtl .unity-scroll-view__content-and-vertical-scroll-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:14 — read-only package content
+- `.unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:18 — read-only package content
+- `.unity-scroller--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:22 — read-only package content
+- `.unity-scroller > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:26 — read-only package content
+- `.unity-scroller--vertical > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:30 — read-only package content
+- `.unity-scroller--horizontal > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:35 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:40 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:44 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:44 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:49 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:54 — read-only package content
+- `.unity-scroller--vertical .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:60 — read-only package content
+- `.unity-scroller--horizontal .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:64 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:68 — read-only package content
+- `.unity-scroller .unity-base-slider__input:focus:enabled .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:72 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger:active:enabled .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:72 — read-only package content
+- `.unity-scroller .unity-base-slider__input:focus:enabled .unity-base-slider__dragger:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:77 — read-only package content
+- `.unity-scroller .unity-base-slider__input:disabled .unity-base-slider__dragger:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:81 — read-only package content
+- `.unity-scroller--vertical .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:85 — read-only package content
+- `.unity-scroller--horizontal .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:90 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:11 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:15 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:19 — read-only package content
+- `.appui-splitview .unity-two-pane-split-view__dragline--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:23 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:29 — read-only package content
+- `.appui-splitview .unity-two-pane-split-view__dragline--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:33 — read-only package content
+- `.appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:39 — read-only package content
+- `.appui--ltr .appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:45 — read-only package content
+- `.appui--rtl .appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:54 — read-only package content
+- `.appui-tabs .unity-scroll-view__content-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Tabs.uss:34 — read-only package content
+- `.unity-disabled.appui-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled .appui-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled.appui-localized-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled .appui-localized-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.appui-textarea .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextArea.uss:29 — read-only package content
+- `.appui-textfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextField.uss:93 — read-only package content
+- `.appui--rtl .appui-textfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextField.uss:98 — read-only package content
+- `.appui-vector2field__container > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector2Field.uss:18 — read-only package content
+- `.appui-vector3field__container > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector3Field.uss:18 — read-only package content
+- `.appui-vector4field__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector4Field.uss:25 — read-only package content
+- `.unity-editor` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Cursors.uss:47 — read-only package content
+- `.appui-thread__replies .unity-scroll-view__content-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Thread.uss:63 — read-only package content
+- `.appui-reaction-picker__grid .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:20 — read-only package content
+- `.appui--rtl .appui-reaction-picker__grid .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:28 — read-only package content
+- `.appui-reaction-picker__grid .unity-scroll-view__content-viewport` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:33 — read-only package content
+- `.unity-hidden` — Packages/com.unity.dt.app-ui/PackageResources/Styles/App UI.uss:92 — read-only package content
+
+## Packages/com.unity.dt.app-ui/PackageResources/Styles/Themes/App UI - Light - Large.tss
+- `.unity-disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:2 — read-only package content
+- `.unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field__input:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:hover > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:hover:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:focus:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-text-field` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:18 — read-only package content
+- `.unity-text-field.appui-text-cursor--transparent` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:22 — read-only package content
+- `.unity-base-text-field__input--placeholder` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:26 — read-only package content
+- `.unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:30 — read-only package content
+- `.unity-base-text-field__input > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:30 — read-only package content
+- `.unity-base-text-field__input:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:36 — read-only package content
+- `.unity-base-text-field__input:disabled > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:36 — read-only package content
+- `.unity-text-element__selectable` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:42 — read-only package content
+- `.unity-collection-view__item` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:46 — read-only package content
+- `.appui .unity-collection-view__item:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:50 — read-only package content
+- `.unity-collection-view__item--selected:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:55 — read-only package content
+- `.unity-collection-view:focus .unity-collection-view__item--selected` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:60 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:77 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:86 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:95 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:95 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:105 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:114 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:123 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:123 — read-only package content
+- `.appui--ltr .appui-actiongroup .appui-actiongroup__item.unity-first-child.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:142 — read-only package content
+- `.appui--rtl .appui-actiongroup .appui-actiongroup__item.unity-first-child.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:142 — read-only package content
+- `.appui-boundsfield__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/BoundsField.uss:25 — read-only package content
+- `.appui-button--quiet.unity-disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Button.uss:262 — read-only package content
+- `.appui-colorwheel.unity-disabled .appui-colorwheel__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:74 — read-only package content
+- `.appui-colorwheel.unity-disabled:hover .appui-colorwheel__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:83 — read-only package content
+- `.appui-svsquare.unity-disabled .appui-svsquare__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:149 — read-only package content
+- `.appui-svsquare.unity-disabled:hover .appui-svsquare__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:155 — read-only package content
+- `.appui-date-field__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DateField.uss:52 — read-only package content
+- `.appui-date-field__input > .unity-text-field__input > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DateField.uss:57 — read-only package content
+- `.appui-dropzone--acceptdrag .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:87 — read-only package content
+- `.appui-dropzone--acceptdrag:hover .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:91 — read-only package content
+- `.appui-dropzone--acceptdrag.is-hovered .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:91 — read-only package content
+- `.appui-dropzone--rejectdrag .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:96 — read-only package content
+- `.appui-dropzone--rejectdrag:hover .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:100 — read-only package content
+- `.appui-dropzone--rejectdrag.is-hovered .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:100 — read-only package content
+- `.appui-fab.appui-fab--accent *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/FAB.uss:19 — read-only package content
+- `.appui-numericalfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/NumericalField.uss:89 — read-only package content
+- `.appui--rtl .appui-numericalfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/NumericalField.uss:94 — read-only package content
+- `.appui-grid-view .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/GridView.uss:72 — read-only package content
+- `.appui--rtl .appui-grid-view .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/GridView.uss:77 — read-only package content
+- `.unity-disabled.appui-heading` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Heading.uss:60 — read-only package content
+- `.unity-disabled .appui-heading` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Heading.uss:60 — read-only package content
+- `.unity-disabled .appui-icon` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Icon.uss:14 — read-only package content
+- `.unity-disabled.appui-icon` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Icon.uss:14 — read-only package content
+- `.appui-rectfield__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/RectField.uss:25 — read-only package content
+- `.unity-scroller` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:2 — read-only package content
+- `.unity-repeat-button` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:6 — read-only package content
+- `.appui--ltr .unity-scroll-view__content-and-vertical-scroll-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:10 — read-only package content
+- `.appui--rtl .unity-scroll-view__content-and-vertical-scroll-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:14 — read-only package content
+- `.unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:18 — read-only package content
+- `.unity-scroller--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:22 — read-only package content
+- `.unity-scroller > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:26 — read-only package content
+- `.unity-scroller--vertical > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:30 — read-only package content
+- `.unity-scroller--horizontal > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:35 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:40 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:44 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:44 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:49 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:54 — read-only package content
+- `.unity-scroller--vertical .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:60 — read-only package content
+- `.unity-scroller--horizontal .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:64 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:68 — read-only package content
+- `.unity-scroller .unity-base-slider__input:focus:enabled .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:72 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger:active:enabled .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:72 — read-only package content
+- `.unity-scroller .unity-base-slider__input:focus:enabled .unity-base-slider__dragger:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:77 — read-only package content
+- `.unity-scroller .unity-base-slider__input:disabled .unity-base-slider__dragger:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:81 — read-only package content
+- `.unity-scroller--vertical .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:85 — read-only package content
+- `.unity-scroller--horizontal .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:90 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:11 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:15 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:19 — read-only package content
+- `.appui-splitview .unity-two-pane-split-view__dragline--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:23 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:29 — read-only package content
+- `.appui-splitview .unity-two-pane-split-view__dragline--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:33 — read-only package content
+- `.appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:39 — read-only package content
+- `.appui--ltr .appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:45 — read-only package content
+- `.appui--rtl .appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:54 — read-only package content
+- `.appui-tabs .unity-scroll-view__content-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Tabs.uss:34 — read-only package content
+- `.unity-disabled.appui-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled .appui-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled.appui-localized-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled .appui-localized-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.appui-textarea .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextArea.uss:29 — read-only package content
+- `.appui-textfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextField.uss:93 — read-only package content
+- `.appui--rtl .appui-textfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextField.uss:98 — read-only package content
+- `.appui-vector2field__container > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector2Field.uss:18 — read-only package content
+- `.appui-vector3field__container > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector3Field.uss:18 — read-only package content
+- `.appui-vector4field__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector4Field.uss:25 — read-only package content
+- `.unity-editor` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Cursors.uss:47 — read-only package content
+- `.appui-thread__replies .unity-scroll-view__content-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Thread.uss:63 — read-only package content
+- `.appui-reaction-picker__grid .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:20 — read-only package content
+- `.appui--rtl .appui-reaction-picker__grid .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:28 — read-only package content
+- `.appui-reaction-picker__grid .unity-scroll-view__content-viewport` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:33 — read-only package content
+- `.unity-hidden` — Packages/com.unity.dt.app-ui/PackageResources/Styles/App UI.uss:92 — read-only package content
+
+## Packages/com.unity.dt.app-ui/PackageResources/Styles/Themes/App UI - Light - Medium.tss
+- `.unity-disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:2 — read-only package content
+- `.unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field__input:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:hover > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:hover:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:focus:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-text-field` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:18 — read-only package content
+- `.unity-text-field.appui-text-cursor--transparent` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:22 — read-only package content
+- `.unity-base-text-field__input--placeholder` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:26 — read-only package content
+- `.unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:30 — read-only package content
+- `.unity-base-text-field__input > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:30 — read-only package content
+- `.unity-base-text-field__input:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:36 — read-only package content
+- `.unity-base-text-field__input:disabled > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:36 — read-only package content
+- `.unity-text-element__selectable` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:42 — read-only package content
+- `.unity-collection-view__item` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:46 — read-only package content
+- `.appui .unity-collection-view__item:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:50 — read-only package content
+- `.unity-collection-view__item--selected:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:55 — read-only package content
+- `.unity-collection-view:focus .unity-collection-view__item--selected` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:60 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:77 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:86 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:95 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:95 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:105 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:114 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:123 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:123 — read-only package content
+- `.appui--ltr .appui-actiongroup .appui-actiongroup__item.unity-first-child.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:142 — read-only package content
+- `.appui--rtl .appui-actiongroup .appui-actiongroup__item.unity-first-child.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:142 — read-only package content
+- `.appui-boundsfield__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/BoundsField.uss:25 — read-only package content
+- `.appui-button--quiet.unity-disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Button.uss:262 — read-only package content
+- `.appui-colorwheel.unity-disabled .appui-colorwheel__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:74 — read-only package content
+- `.appui-colorwheel.unity-disabled:hover .appui-colorwheel__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:83 — read-only package content
+- `.appui-svsquare.unity-disabled .appui-svsquare__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:149 — read-only package content
+- `.appui-svsquare.unity-disabled:hover .appui-svsquare__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:155 — read-only package content
+- `.appui-date-field__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DateField.uss:52 — read-only package content
+- `.appui-date-field__input > .unity-text-field__input > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DateField.uss:57 — read-only package content
+- `.appui-dropzone--acceptdrag .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:87 — read-only package content
+- `.appui-dropzone--acceptdrag:hover .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:91 — read-only package content
+- `.appui-dropzone--acceptdrag.is-hovered .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:91 — read-only package content
+- `.appui-dropzone--rejectdrag .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:96 — read-only package content
+- `.appui-dropzone--rejectdrag:hover .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:100 — read-only package content
+- `.appui-dropzone--rejectdrag.is-hovered .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:100 — read-only package content
+- `.appui-fab.appui-fab--accent *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/FAB.uss:19 — read-only package content
+- `.appui-numericalfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/NumericalField.uss:89 — read-only package content
+- `.appui--rtl .appui-numericalfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/NumericalField.uss:94 — read-only package content
+- `.appui-grid-view .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/GridView.uss:72 — read-only package content
+- `.appui--rtl .appui-grid-view .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/GridView.uss:77 — read-only package content
+- `.unity-disabled.appui-heading` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Heading.uss:60 — read-only package content
+- `.unity-disabled .appui-heading` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Heading.uss:60 — read-only package content
+- `.unity-disabled .appui-icon` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Icon.uss:14 — read-only package content
+- `.unity-disabled.appui-icon` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Icon.uss:14 — read-only package content
+- `.appui-rectfield__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/RectField.uss:25 — read-only package content
+- `.unity-scroller` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:2 — read-only package content
+- `.unity-repeat-button` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:6 — read-only package content
+- `.appui--ltr .unity-scroll-view__content-and-vertical-scroll-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:10 — read-only package content
+- `.appui--rtl .unity-scroll-view__content-and-vertical-scroll-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:14 — read-only package content
+- `.unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:18 — read-only package content
+- `.unity-scroller--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:22 — read-only package content
+- `.unity-scroller > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:26 — read-only package content
+- `.unity-scroller--vertical > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:30 — read-only package content
+- `.unity-scroller--horizontal > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:35 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:40 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:44 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:44 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:49 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:54 — read-only package content
+- `.unity-scroller--vertical .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:60 — read-only package content
+- `.unity-scroller--horizontal .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:64 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:68 — read-only package content
+- `.unity-scroller .unity-base-slider__input:focus:enabled .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:72 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger:active:enabled .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:72 — read-only package content
+- `.unity-scroller .unity-base-slider__input:focus:enabled .unity-base-slider__dragger:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:77 — read-only package content
+- `.unity-scroller .unity-base-slider__input:disabled .unity-base-slider__dragger:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:81 — read-only package content
+- `.unity-scroller--vertical .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:85 — read-only package content
+- `.unity-scroller--horizontal .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:90 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:11 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:15 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:19 — read-only package content
+- `.appui-splitview .unity-two-pane-split-view__dragline--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:23 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:29 — read-only package content
+- `.appui-splitview .unity-two-pane-split-view__dragline--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:33 — read-only package content
+- `.appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:39 — read-only package content
+- `.appui--ltr .appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:45 — read-only package content
+- `.appui--rtl .appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:54 — read-only package content
+- `.appui-tabs .unity-scroll-view__content-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Tabs.uss:34 — read-only package content
+- `.unity-disabled.appui-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled .appui-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled.appui-localized-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled .appui-localized-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.appui-textarea .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextArea.uss:29 — read-only package content
+- `.appui-textfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextField.uss:93 — read-only package content
+- `.appui--rtl .appui-textfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextField.uss:98 — read-only package content
+- `.appui-vector2field__container > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector2Field.uss:18 — read-only package content
+- `.appui-vector3field__container > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector3Field.uss:18 — read-only package content
+- `.appui-vector4field__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector4Field.uss:25 — read-only package content
+- `.unity-editor` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Cursors.uss:47 — read-only package content
+- `.appui-thread__replies .unity-scroll-view__content-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Thread.uss:63 — read-only package content
+- `.appui-reaction-picker__grid .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:20 — read-only package content
+- `.appui--rtl .appui-reaction-picker__grid .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:28 — read-only package content
+- `.appui-reaction-picker__grid .unity-scroll-view__content-viewport` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:33 — read-only package content
+- `.unity-hidden` — Packages/com.unity.dt.app-ui/PackageResources/Styles/App UI.uss:92 — read-only package content
+
+## Packages/com.unity.dt.app-ui/PackageResources/Styles/Themes/App UI - Light - Small.tss
+- `.unity-disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:2 — read-only package content
+- `.unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field__input:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:hover > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:hover:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:focus:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-text-field` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:18 — read-only package content
+- `.unity-text-field.appui-text-cursor--transparent` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:22 — read-only package content
+- `.unity-base-text-field__input--placeholder` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:26 — read-only package content
+- `.unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:30 — read-only package content
+- `.unity-base-text-field__input > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:30 — read-only package content
+- `.unity-base-text-field__input:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:36 — read-only package content
+- `.unity-base-text-field__input:disabled > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:36 — read-only package content
+- `.unity-text-element__selectable` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:42 — read-only package content
+- `.unity-collection-view__item` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:46 — read-only package content
+- `.appui .unity-collection-view__item:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:50 — read-only package content
+- `.unity-collection-view__item--selected:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:55 — read-only package content
+- `.unity-collection-view:focus .unity-collection-view__item--selected` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:60 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:77 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:86 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:95 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:95 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:105 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:114 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:123 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:123 — read-only package content
+- `.appui--ltr .appui-actiongroup .appui-actiongroup__item.unity-first-child.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:142 — read-only package content
+- `.appui--rtl .appui-actiongroup .appui-actiongroup__item.unity-first-child.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:142 — read-only package content
+- `.appui-boundsfield__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/BoundsField.uss:25 — read-only package content
+- `.appui-button--quiet.unity-disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Button.uss:262 — read-only package content
+- `.appui-colorwheel.unity-disabled .appui-colorwheel__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:74 — read-only package content
+- `.appui-colorwheel.unity-disabled:hover .appui-colorwheel__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:83 — read-only package content
+- `.appui-svsquare.unity-disabled .appui-svsquare__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:149 — read-only package content
+- `.appui-svsquare.unity-disabled:hover .appui-svsquare__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:155 — read-only package content
+- `.appui-date-field__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DateField.uss:52 — read-only package content
+- `.appui-date-field__input > .unity-text-field__input > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DateField.uss:57 — read-only package content
+- `.appui-dropzone--acceptdrag .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:87 — read-only package content
+- `.appui-dropzone--acceptdrag:hover .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:91 — read-only package content
+- `.appui-dropzone--acceptdrag.is-hovered .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:91 — read-only package content
+- `.appui-dropzone--rejectdrag .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:96 — read-only package content
+- `.appui-dropzone--rejectdrag:hover .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:100 — read-only package content
+- `.appui-dropzone--rejectdrag.is-hovered .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:100 — read-only package content
+- `.appui-fab.appui-fab--accent *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/FAB.uss:19 — read-only package content
+- `.appui-numericalfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/NumericalField.uss:89 — read-only package content
+- `.appui--rtl .appui-numericalfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/NumericalField.uss:94 — read-only package content
+- `.appui-grid-view .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/GridView.uss:72 — read-only package content
+- `.appui--rtl .appui-grid-view .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/GridView.uss:77 — read-only package content
+- `.unity-disabled.appui-heading` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Heading.uss:60 — read-only package content
+- `.unity-disabled .appui-heading` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Heading.uss:60 — read-only package content
+- `.unity-disabled .appui-icon` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Icon.uss:14 — read-only package content
+- `.unity-disabled.appui-icon` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Icon.uss:14 — read-only package content
+- `.appui-rectfield__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/RectField.uss:25 — read-only package content
+- `.unity-scroller` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:2 — read-only package content
+- `.unity-repeat-button` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:6 — read-only package content
+- `.appui--ltr .unity-scroll-view__content-and-vertical-scroll-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:10 — read-only package content
+- `.appui--rtl .unity-scroll-view__content-and-vertical-scroll-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:14 — read-only package content
+- `.unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:18 — read-only package content
+- `.unity-scroller--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:22 — read-only package content
+- `.unity-scroller > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:26 — read-only package content
+- `.unity-scroller--vertical > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:30 — read-only package content
+- `.unity-scroller--horizontal > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:35 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:40 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:44 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:44 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:49 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:54 — read-only package content
+- `.unity-scroller--vertical .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:60 — read-only package content
+- `.unity-scroller--horizontal .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:64 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:68 — read-only package content
+- `.unity-scroller .unity-base-slider__input:focus:enabled .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:72 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger:active:enabled .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:72 — read-only package content
+- `.unity-scroller .unity-base-slider__input:focus:enabled .unity-base-slider__dragger:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:77 — read-only package content
+- `.unity-scroller .unity-base-slider__input:disabled .unity-base-slider__dragger:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:81 — read-only package content
+- `.unity-scroller--vertical .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:85 — read-only package content
+- `.unity-scroller--horizontal .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:90 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:11 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:15 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:19 — read-only package content
+- `.appui-splitview .unity-two-pane-split-view__dragline--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:23 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:29 — read-only package content
+- `.appui-splitview .unity-two-pane-split-view__dragline--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:33 — read-only package content
+- `.appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:39 — read-only package content
+- `.appui--ltr .appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:45 — read-only package content
+- `.appui--rtl .appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:54 — read-only package content
+- `.appui-tabs .unity-scroll-view__content-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Tabs.uss:34 — read-only package content
+- `.unity-disabled.appui-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled .appui-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled.appui-localized-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled .appui-localized-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.appui-textarea .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextArea.uss:29 — read-only package content
+- `.appui-textfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextField.uss:93 — read-only package content
+- `.appui--rtl .appui-textfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextField.uss:98 — read-only package content
+- `.appui-vector2field__container > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector2Field.uss:18 — read-only package content
+- `.appui-vector3field__container > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector3Field.uss:18 — read-only package content
+- `.appui-vector4field__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector4Field.uss:25 — read-only package content
+- `.unity-editor` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Cursors.uss:47 — read-only package content
+- `.appui-thread__replies .unity-scroll-view__content-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Thread.uss:63 — read-only package content
+- `.appui-reaction-picker__grid .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:20 — read-only package content
+- `.appui--rtl .appui-reaction-picker__grid .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:28 — read-only package content
+- `.appui-reaction-picker__grid .unity-scroll-view__content-viewport` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:33 — read-only package content
+- `.unity-hidden` — Packages/com.unity.dt.app-ui/PackageResources/Styles/App UI.uss:92 — read-only package content
+
+## Packages/com.unity.dt.app-ui/PackageResources/Styles/Themes/App UI.tss
+- `.unity-disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:2 — read-only package content
+- `.unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field__input:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:hover > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:hover:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-base-text-field:focus:enabled > .unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:6 — read-only package content
+- `.unity-text-field` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:18 — read-only package content
+- `.unity-text-field.appui-text-cursor--transparent` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:22 — read-only package content
+- `.unity-base-text-field__input--placeholder` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:26 — read-only package content
+- `.unity-base-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:30 — read-only package content
+- `.unity-base-text-field__input > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:30 — read-only package content
+- `.unity-base-text-field__input:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:36 — read-only package content
+- `.unity-base-text-field__input:disabled > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:36 — read-only package content
+- `.unity-text-element__selectable` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:42 — read-only package content
+- `.unity-collection-view__item` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:46 — read-only package content
+- `.appui .unity-collection-view__item:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:50 — read-only package content
+- `.unity-collection-view__item--selected:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:55 — read-only package content
+- `.unity-collection-view:focus .unity-collection-view__item--selected` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/UITK.uss:60 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:77 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:86 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:95 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-first-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:95 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:105 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:114 — read-only package content
+- `.appui--ltr .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:123 — read-only package content
+- `.appui--rtl .appui-actiongroup--compact.appui-actiongroup--vertical .appui-actiongroup__item.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:123 — read-only package content
+- `.appui--ltr .appui-actiongroup .appui-actiongroup__item.unity-first-child.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:142 — read-only package content
+- `.appui--rtl .appui-actiongroup .appui-actiongroup__item.unity-first-child.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ActionGroup.uss:142 — read-only package content
+- `.appui-boundsfield__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/BoundsField.uss:25 — read-only package content
+- `.appui-button--quiet.unity-disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Button.uss:262 — read-only package content
+- `.appui-colorwheel.unity-disabled .appui-colorwheel__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:74 — read-only package content
+- `.appui-colorwheel.unity-disabled:hover .appui-colorwheel__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:83 — read-only package content
+- `.appui-svsquare.unity-disabled .appui-svsquare__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:149 — read-only package content
+- `.appui-svsquare.unity-disabled:hover .appui-svsquare__thumb` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ColorWheel.uss:155 — read-only package content
+- `.appui-date-field__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DateField.uss:52 — read-only package content
+- `.appui-date-field__input > .unity-text-field__input > .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DateField.uss:57 — read-only package content
+- `.appui-dropzone--acceptdrag .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:87 — read-only package content
+- `.appui-dropzone--acceptdrag:hover .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:91 — read-only package content
+- `.appui-dropzone--acceptdrag.is-hovered .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:91 — read-only package content
+- `.appui-dropzone--rejectdrag .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:96 — read-only package content
+- `.appui-dropzone--rejectdrag:hover .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:100 — read-only package content
+- `.appui-dropzone--rejectdrag.is-hovered .unity-text-element` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/DropZone.uss:100 — read-only package content
+- `.appui-fab.appui-fab--accent *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/FAB.uss:19 — read-only package content
+- `.appui-numericalfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/NumericalField.uss:89 — read-only package content
+- `.appui--rtl .appui-numericalfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/NumericalField.uss:94 — read-only package content
+- `.appui-grid-view .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/GridView.uss:72 — read-only package content
+- `.appui--rtl .appui-grid-view .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/GridView.uss:77 — read-only package content
+- `.unity-disabled.appui-heading` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Heading.uss:60 — read-only package content
+- `.unity-disabled .appui-heading` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Heading.uss:60 — read-only package content
+- `.unity-disabled .appui-icon` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Icon.uss:14 — read-only package content
+- `.unity-disabled.appui-icon` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Icon.uss:14 — read-only package content
+- `.appui-rectfield__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/RectField.uss:25 — read-only package content
+- `.unity-scroller` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:2 — read-only package content
+- `.unity-repeat-button` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:6 — read-only package content
+- `.appui--ltr .unity-scroll-view__content-and-vertical-scroll-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:10 — read-only package content
+- `.appui--rtl .unity-scroll-view__content-and-vertical-scroll-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:14 — read-only package content
+- `.unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:18 — read-only package content
+- `.unity-scroller--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:22 — read-only package content
+- `.unity-scroller > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:26 — read-only package content
+- `.unity-scroller--vertical > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:30 — read-only package content
+- `.unity-scroller--horizontal > .unity-scroller__slider` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:35 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:40 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:44 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:44 — read-only package content
+- `.unity-scroller .unity-base-slider__tracker` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:49 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:54 — read-only package content
+- `.unity-scroller--vertical .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:60 — read-only package content
+- `.unity-scroller--horizontal .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:64 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:68 — read-only package content
+- `.unity-scroller .unity-base-slider__input:focus:enabled .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:72 — read-only package content
+- `.unity-scroller .unity-base-slider__dragger:active:enabled .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:72 — read-only package content
+- `.unity-scroller .unity-base-slider__input:focus:enabled .unity-base-slider__dragger:hover:enabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:77 — read-only package content
+- `.unity-scroller .unity-base-slider__input:disabled .unity-base-slider__dragger:disabled` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:81 — read-only package content
+- `.unity-scroller--vertical .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:85 — read-only package content
+- `.unity-scroller--horizontal .unity-base-slider__dragger` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ScrollView.uss:90 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:11 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor:hover` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:15 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:19 — read-only package content
+- `.appui-splitview .unity-two-pane-split-view__dragline--horizontal` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:23 — read-only package content
+- `.appui-splitview > .unity-two-pane-split-view__dragline-anchor--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:29 — read-only package content
+- `.appui-splitview .unity-two-pane-split-view__dragline--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/SplitView.uss:33 — read-only package content
+- `.appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:39 — read-only package content
+- `.appui--ltr .appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:45 — read-only package content
+- `.appui--rtl .appui-stepper__button.unity-last-child` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Stepper.uss:54 — read-only package content
+- `.appui-tabs .unity-scroll-view__content-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Tabs.uss:34 — read-only package content
+- `.unity-disabled.appui-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled .appui-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled.appui-localized-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.unity-disabled .appui-localized-text` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Text.uss:52 — read-only package content
+- `.appui-textarea .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextArea.uss:29 — read-only package content
+- `.appui-textfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextField.uss:93 — read-only package content
+- `.appui--rtl .appui-textfield__input > .unity-text-field__input` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/TextField.uss:98 — read-only package content
+- `.appui-vector2field__container > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector2Field.uss:18 — read-only package content
+- `.appui-vector3field__container > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector3Field.uss:18 — read-only package content
+- `.appui-vector4field__row > *` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Vector4Field.uss:25 — read-only package content
+- `.unity-editor` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Cursors.uss:47 — read-only package content
+- `.appui-thread__replies .unity-scroll-view__content-container` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/Thread.uss:63 — read-only package content
+- `.appui-reaction-picker__grid .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:20 — read-only package content
+- `.appui--rtl .appui-reaction-picker__grid .unity-scroller--vertical` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:28 — read-only package content
+- `.appui-reaction-picker__grid .unity-scroll-view__content-viewport` — Packages/com.unity.dt.app-ui/PackageResources/Styles/Components/ReactionPicker.uss:33 — read-only package content
+- `.unity-hidden` — Packages/com.unity.dt.app-ui/PackageResources/Styles/App UI.uss:92 — read-only package content
+
+## Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.tss
+- `VisualElement` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:19 — read-only package content
+- `PanelRootElement > .unity-base-dropdown` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:42 — read-only package content
+- `#debug-window-tabview .unity-tab-view__content-viewport` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:51 — read-only package content
+- `#debug-window-tabview .unity-tab__header:checked > .unity-tab__header-underline` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:56 — read-only package content
+- `#debug-window-tabview .unity-tab__header` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:60 — read-only package content
+- `#debug-window-tabview .unity-tab__header:checked` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:64 — read-only package content
+- `#debug-window-tabview .unity-tab__header:hover` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:67 — read-only package content
+- `#debug-window-tabview .unity-tab__header` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:71 — read-only package content
+- `#debug-window-tabview RepeatButton` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:76 — read-only package content
+- `#debug-window-tabview RepeatButton:hover` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:81 — read-only package content
+- `.debug-window-basefield_boolean .unity-base-field__input` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:127 — read-only package content
+- `.debug-window-stepper-field > .unity-base-field__input` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:143 — read-only package content
+- `.debug-window-foldout > .unity-foldout__content` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:149 — read-only package content
+- `.unity-inspector-element:focus > .unity-label` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:159 — read-only package content
+- `.unity-inspector-element:focus:enabled > .unity-base-field__label` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:163 — read-only package content
+- `.unity-foldout__toggle .unity-toggle__input:focus:enabled > .unity-label` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:167 — read-only package content
+- `.unity-base-popup-field__input` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:209 — read-only package content
+- `.unity-base-popup-field__input:hover` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:214 — read-only package content
+- `.unity-base-popup-field:active:enabled > .unity-base-popup-field__input` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:220 — read-only package content
+- `.unity-base-popup-field__input .unity-base-popup-field__arrow` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:224 — read-only package content
+- `.unity-base-dropdown__container-inner` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:229 — read-only package content
+- `.unity-base-field .unity-button` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:234 — read-only package content
+- `.unity-base-field:hover .unity-button` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:239 — read-only package content
+- `.unity-base-field .unity-button:hover` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:242 — read-only package content
+- `.unity-base-text-field__input` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:246 — read-only package content
+- `Scroller #unity-tracker` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:251 — read-only package content
+- `Scroller #unity-dragger` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:256 — read-only package content
+- `Scroller #unity-dragger:hover` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:260 — read-only package content
+- `Scroller #unity-low-button` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:264 — read-only package content
+- `Scroller #unity-high-button` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:268 — read-only package content
+- `.debug-window-stepper-field > .unity-base-field__label` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:285 — read-only package content
+- `.unity-progress-bar` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:291 — read-only package content
+- `.unity-progress-bar__background` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:297 — read-only package content
+- `.unity-progress-bar__progress` — Packages/com.unity.render-pipelines.core/Runtime/Debugging/Runtime UI Resources/RuntimeDebugWindow.uss:304 — read-only package content
+
