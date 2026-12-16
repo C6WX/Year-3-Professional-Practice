@@ -1,0 +1,14 @@
+enemy movement x
+player rotation x
+camera shake x
+player hit flash x
+melee attack
+ranged attack
+Health UI x
+Enemy Spawn x
+Game over screen with restart button x
+Kill Counter?
+
+Build Project 
+Create ReadMe
+add ai usage to say that I used it to help teach me material swapping and help fix errors

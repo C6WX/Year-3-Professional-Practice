@@ -3,7 +3,9 @@ using UnityEngine.InputSystem;
 
 public class Player : MonoBehaviour
 {
+    [Header("MovementSettings")]
     [SerializeField] private float moveSpeed = 5f;
+    [SerializeField] private float rotationSpeed = 720f;
     [SerializeField] private float dashDistance = 3f;
     [SerializeField] private float dashCooldown = 1f;
 
@@ -28,15 +30,22 @@ public class Player : MonoBehaviour
         horizontalInput = moveInput.x;
         verticalInput = moveInput.y;
 
-        transform.Translate(Vector3.right * (horizontalInput * moveSpeed * Time.deltaTime));
-        transform.Translate(Vector3.forward * (verticalInput * moveSpeed * Time.deltaTime));
+        Vector3 moveDirection = new Vector3(horizontalInput, 0f, verticalInput);
+
+        transform.Translate(moveDirection * (moveSpeed * Time.deltaTime), Space.World);
+
+        //Rotate toward movement direction
+        if (moveDirection.sqrMagnitude > 0.001f)
+        {
+            Quaternion targetRotation = Quaternion.LookRotation(moveDirection, Vector3.up);
+            transform.rotation = Quaternion.RotateTowards(transform.rotation, targetRotation, rotationSpeed * Time.deltaTime);
+        }
 
         //Dash in movement direction
         if (dashAction.WasPressedThisFrame() && Time.time >= nextDashTime)
         {
             nextDashTime = Time.time + dashCooldown;
-            transform.Translate(Vector3.right * (horizontalInput * dashDistance));
-            transform.Translate(Vector3.forward * (verticalInput * dashDistance));
+            transform.Translate(moveDirection * dashDistance, Space.World);
         }
     }
 }
