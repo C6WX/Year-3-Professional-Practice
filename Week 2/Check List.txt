@@ -11,7 +11,8 @@ Game over screen with restart button x
 Kill Counter x
 Dash cooldown bar? 
 
-Build Project 
+Build Project x
+Upload to Itch x
 Create ReadMe x
 Finish ReadMe
 add ai usage to say that I used it to help teach me material swapping and help fix errors x

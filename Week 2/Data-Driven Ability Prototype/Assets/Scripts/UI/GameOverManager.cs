@@ -1,14 +1,14 @@
-using System.Collections;
 using UnityEngine;
-using UnityEngine.EventSystems;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 [RequireComponent(typeof(AudioSource))]
 public class GameOverManager : MonoBehaviour
 {
+    [Header("UI")]
     [SerializeField] private GameObject gameOverPanel;
-    [SerializeField] private Selectable firstSelectedButton;
+    [SerializeField] private Button restartButton;
+    [SerializeField] private Button quitButton;
 
     [Header("Audio")]
     [SerializeField] private AudioSource audioSource;
@@ -18,6 +18,7 @@ public class GameOverManager : MonoBehaviour
     private void Awake()
     {
         Time.timeScale = 1f;
+
         if (gameOverPanel != null)
         {
             gameOverPanel.SetActive(false);
@@ -32,6 +33,31 @@ public class GameOverManager : MonoBehaviour
         {
             audioSource.ignoreListenerPause = true;
         }
+
+        if (restartButton != null)
+        {
+            restartButton.onClick.RemoveListener(RestartGame);
+            restartButton.onClick.AddListener(RestartGame);
+        }
+
+        if (quitButton != null)
+        {
+            quitButton.onClick.RemoveListener(QuitGame);
+            quitButton.onClick.AddListener(QuitGame);
+        }
+    }
+
+    private void OnDestroy()
+    {
+        if (restartButton != null)
+        {
+            restartButton.onClick.RemoveListener(RestartGame);
+        }
+
+        if (quitButton != null)
+        {
+            quitButton.onClick.RemoveListener(QuitGame);
+        }
     }
 
     public void ShowGameOver()
@@ -43,22 +69,6 @@ public class GameOverManager : MonoBehaviour
 
         PlayGameOverSound();
         Time.timeScale = 0f;
-
-        if (firstSelectedButton != null)
-        {
-            StartCoroutine(SelectButtonNextFrame(firstSelectedButton.gameObject));
-        }
-    }
-
-    private IEnumerator SelectButtonNextFrame(GameObject target)
-    {
-        yield return null;
-
-        if (EventSystem.current != null && target != null && target.activeInHierarchy)
-        {
-            EventSystem.current.SetSelectedGameObject(null);
-            EventSystem.current.SetSelectedGameObject(target);
-        }
     }
 
     private void PlayGameOverSound()

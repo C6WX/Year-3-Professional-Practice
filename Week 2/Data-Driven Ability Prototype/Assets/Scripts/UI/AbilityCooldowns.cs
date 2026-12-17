@@ -9,6 +9,9 @@ public class AbilityCooldowns : MonoBehaviour
     [SerializeField] private Image swordForeground;
     [SerializeField] private Sword sword;
 
+    [SerializeField] private Image dashForeground;
+    [SerializeField] private Player player;
+
     private void Awake()
     {
         if (shoot == null)
@@ -19,6 +22,11 @@ public class AbilityCooldowns : MonoBehaviour
         if (sword == null)
         {
             sword = FindAnyObjectByType<Sword>();
+        }
+
+        if (player == null)
+        {
+            player = FindAnyObjectByType<Player>();
         }
     }
 
@@ -32,6 +40,11 @@ public class AbilityCooldowns : MonoBehaviour
         if (swordForeground != null && sword != null)
         {
             swordForeground.fillAmount = sword.RemainingSwordCooldown();
+        }
+
+        if (dashForeground != null && player != null)
+        {
+            dashForeground.fillAmount = player.RemainingDashCooldown();
         }
     }
 
@@ -50,6 +63,15 @@ public class AbilityCooldowns : MonoBehaviour
         if (swordForeground != null && activeSword != null)
         {
             swordForeground.fillAmount = activeSword.RemainingSwordCooldown();
+        }
+    }
+
+    public void UpdateDashUI(Player targetPlayer)
+    {
+        Player activePlayer = targetPlayer != null ? targetPlayer : player;
+        if (dashForeground != null && activePlayer != null)
+        {
+            dashForeground.fillAmount = activePlayer.RemainingDashCooldown();
         }
     }
 }

@@ -44,6 +44,17 @@ public class Player : MonoBehaviour
         }
     }
 
+    public float RemainingDashCooldown()
+    {
+        if (dashCooldown <= 0f || Time.time >= nextDashTime)
+        {
+            return 0f;
+        }
+
+        float remaining = nextDashTime - Time.time;
+        return Mathf.Clamp01(remaining / dashCooldown);
+    }
+
     private void BindActions()
     {
         if (playerInput == null || playerInput.actions == null)
