@@ -15,4 +15,9 @@ public class EnemyAttack : MonoBehaviour
          health.TakeDamage(damage);
       }
    }
+
+   public void Death()
+   {
+      Destroy(gameObject);
+   }
 }

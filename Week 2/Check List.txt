@@ -9,6 +9,7 @@ Health UI x
 Enemy Spawn x
 Game over screen with restart button x
 Kill Counter x
+Dash cooldown bar? 
 
 Build Project 
 Create ReadMe x
