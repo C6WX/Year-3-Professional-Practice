@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.Events;
 
+[RequireComponent(typeof(AudioSource))]
 public class Shoot : MonoBehaviour
 {
     [Header("Settings")]
@@ -11,6 +12,11 @@ public class Shoot : MonoBehaviour
     [SerializeField] private float fireCooldown = 2f;
     [SerializeField] private float maxFireCooldown = 2f;
     [SerializeField] private float spawnDistance = 0.2f;
+
+    [Header("Audio")]
+    [SerializeField] private AudioSource audioSource;
+    [SerializeField] private AudioClip fireSound;
+    [SerializeField] [Range(0f, 1f)] private float fireVolume = 1f;
 
     private float cooldownTimer;
     private Collider[] _playerColliders;
@@ -32,6 +38,11 @@ public class Shoot : MonoBehaviour
     private void Awake()
     {
         _playerColliders = GetComponentsInChildren<Collider>();
+
+        if (audioSource == null)
+        {
+            audioSource = GetComponent<AudioSource>();
+        }
     }
 
     private void OnFire(InputValue inputValue)
@@ -57,6 +68,8 @@ public class Shoot : MonoBehaviour
     {
         if (bulletPrefab == null) return;
 
+        PlayFireSound();
+
         Transform origin = muzzlePoint != null ? muzzlePoint : transform;
         Vector3 fireDirection = origin.forward;
         Vector3 spawnPosition = origin.position + fireDirection * spawnDistance;
@@ -80,5 +93,15 @@ public class Shoot : MonoBehaviour
             rb.collisionDetectionMode = CollisionDetectionMode.ContinuousDynamic;
             rb.linearVelocity = fireDirection * bulletSpeed;
         }
+    }
+
+    private void PlayFireSound()
+    {
+        if (audioSource == null || fireSound == null)
+        {
+            return;
+        }
+
+        audioSource.PlayOneShot(fireSound, fireVolume);
     }
 }

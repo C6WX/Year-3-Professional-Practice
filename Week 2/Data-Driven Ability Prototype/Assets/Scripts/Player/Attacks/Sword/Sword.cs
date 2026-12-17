@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
+[RequireComponent(typeof(AudioSource))]
 public class Sword : MonoBehaviour
 {
     [Header("Attack Values")]
@@ -16,6 +17,11 @@ public class Sword : MonoBehaviour
     [SerializeField] private GameObject hitEffect;
     [SerializeField] private float hitEffectLifetime = 2f;
 
+    [Header("Audio")]
+    [SerializeField] private AudioSource audioSource;
+    [SerializeField] private AudioClip swordSound;
+    [SerializeField] [Range(0f, 1f)] private float swordVolume = 1f;
+
     private float _cooldownTimer;
     private float _attackDelayTimer;
     private bool _waitingForAttackDelay;
@@ -28,6 +34,14 @@ public class Sword : MonoBehaviour
         }
 
         return Mathf.Clamp01(_cooldownTimer / cooldownDuration);
+    }
+
+    private void Awake()
+    {
+        if (audioSource == null)
+        {
+            audioSource = GetComponent<AudioSource>();
+        }
     }
 
     private void Update()
@@ -64,6 +78,7 @@ public class Sword : MonoBehaviour
         }
 
         _cooldownTimer = cooldownDuration;
+        PlaySwordSound();
 
         if (attackDelay <= 0f)
         {
@@ -77,6 +92,16 @@ public class Sword : MonoBehaviour
             _attackDelayTimer = attackDelay;
             _waitingForAttackDelay = true;
         }
+    }
+
+    private void PlaySwordSound()
+    {
+        if (audioSource == null || swordSound == null)
+        {
+            return;
+        }
+
+        audioSource.PlayOneShot(swordSound, swordVolume);
     }
 
     private void AttackRaycast()
@@ -118,7 +143,6 @@ public class Sword : MonoBehaviour
                 continue;
             }
 
-            // Ensure the hit/target is in front of the player, not behind
             Vector3 checkPoint = hit.point == Vector3.zero ? hit.collider.ClosestPoint(origin) : hit.point;
             Vector3 toTarget = checkPoint - origin;
             toTarget.y = 0f;
