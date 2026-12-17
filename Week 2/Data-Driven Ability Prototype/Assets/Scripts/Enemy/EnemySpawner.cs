@@ -8,13 +8,13 @@ public class EnemySpawner : MonoBehaviour
 
     [SerializeField] private float minimumSpawnTime = 1f;
     [SerializeField] private float maximumSpawnTime = 3f;
+    [SerializeField] private float spawnRadius = 1.5f;
 
     private float _timeUntilSpawn;
     private readonly List<GameObject> _activeEnemies = new List<GameObject>();
 
     private void SetTimeUntilSpawn()
     {
-        // Sets the time until spawn between the min and max
         _timeUntilSpawn = Random.Range(minimumSpawnTime, maximumSpawnTime);
     }
 
@@ -25,25 +25,23 @@ public class EnemySpawner : MonoBehaviour
 
     private void Update()
     {
-        // Remove any enemies that have been destroyed
-        _activeEnemies.RemoveAll(enemy => enemy == null);
+        _activeEnemies.RemoveAll(enemy => enemy == null || !enemy.activeInHierarchy);
 
-        // Don't count down or spawn while at the instance limit
         if (_activeEnemies.Count >= maxEnemies)
         {
             return;
         }
 
-        // Counts down the time until spawn
         _timeUntilSpawn -= Time.deltaTime;
 
         if (_timeUntilSpawn <= 0f)
         {
-            // Spawns the enemy at the spawner and tracks it
-            GameObject newEnemy = Instantiate(enemyPrefab, transform.position, Quaternion.identity);
+            Vector2 randomCircle = Random.insideUnitCircle * spawnRadius;
+            Vector3 spawnPos = transform.position + new Vector3(randomCircle.x, 0f, randomCircle.y);
+
+            GameObject newEnemy = Instantiate(enemyPrefab, spawnPos, Quaternion.identity);
             _activeEnemies.Add(newEnemy);
 
-            // Restarts the spawn timer
             SetTimeUntilSpawn();
         }
     }
