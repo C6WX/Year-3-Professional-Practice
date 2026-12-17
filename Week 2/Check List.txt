@@ -3,13 +3,14 @@ player rotation x
 camera shake x
 player hit flash x
 melee attack
-ranged attack
-controller support
+ranged attack x
+controller support x?
 Health UI x
 Enemy Spawn x
 Game over screen with restart button x
-Kill Counter?
+Kill Counter x
 
 Build Project 
-Create ReadMe
-add ai usage to say that I used it to help teach me material swapping and help fix errors
+Create ReadMe x
+Finish ReadMe
+add ai usage to say that I used it to help teach me material swapping and help fix errors x

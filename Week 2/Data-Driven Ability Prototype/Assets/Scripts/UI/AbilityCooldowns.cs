@@ -30,4 +30,7 @@ public class AbilityCooldowns : MonoBehaviour
             gunForeground.fillAmount = activeShoot.RemainingCooldown();
         }
     }
+    
+    [SerializeField] private Image swordForeground;
+    
 }

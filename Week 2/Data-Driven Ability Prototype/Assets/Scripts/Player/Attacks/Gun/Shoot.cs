@@ -6,10 +6,11 @@ public class Shoot : MonoBehaviour
 {
     [Header("Settings")]
     [SerializeField] private GameObject bulletPrefab;
+    [SerializeField] private Transform muzzlePoint;
     [SerializeField] private float bulletSpeed = 20f;
     [SerializeField] private float fireCooldown = 2f;
     [SerializeField] private float maxFireCooldown = 2f;
-    [SerializeField] private float spawnDistance = 1.5f;
+    [SerializeField] private float spawnDistance = 0.2f;
 
     private float cooldownTimer;
     private Collider[] _playerColliders;
@@ -56,8 +57,11 @@ public class Shoot : MonoBehaviour
     {
         if (bulletPrefab == null) return;
 
-        Vector3 spawnPosition = transform.position + transform.forward * spawnDistance;
-        GameObject bullet = Instantiate(bulletPrefab, spawnPosition, transform.rotation);
+        Transform origin = muzzlePoint != null ? muzzlePoint : transform;
+        Vector3 fireDirection = origin.forward;
+        Vector3 spawnPosition = origin.position + fireDirection * spawnDistance;
+
+        GameObject bullet = Instantiate(bulletPrefab, spawnPosition, origin.rotation);
 
         Collider[] bulletColliders = bullet.GetComponentsInChildren<Collider>();
         foreach (Collider bulletCol in bulletColliders)
@@ -74,7 +78,7 @@ public class Shoot : MonoBehaviour
         if (bullet.TryGetComponent<Rigidbody>(out Rigidbody rb))
         {
             rb.collisionDetectionMode = CollisionDetectionMode.ContinuousDynamic;
-            rb.linearVelocity = transform.forward * bulletSpeed;
+            rb.linearVelocity = fireDirection * bulletSpeed;
         }
     }
 }
