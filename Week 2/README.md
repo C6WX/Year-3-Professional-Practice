@@ -43,7 +43,9 @@ Sword Sound Effect by <a href="https://pixabay.com/users/freesound_community-466
 Background Music by <a href="https://pixabay.com/users/mondamusic-54713575/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=512837">MondaMusic</a> from <a href="https://pixabay.com/music//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=512837">Pixabay</a>
 
 ## Time Spent
-16/12/26: 4h 47m
-17/12/26: AM: 2h:36m PM: 4h 20m
+16/12/26: 4h 47m <br>
+17/12/26: 6h 36m <br>
 18/12/26: 
+### Total
+
 
