@@ -21,17 +21,18 @@ https://c6wx.itch.io/bullet-hell-game-base
 
 ## Status of each task
 ### Player Controller
-
+To fulfill this task, my game includes player movement with a top down camera that follows, and a dash ability that activates when the player presses space, with a visible cooldown within the UI. All input within the game uses Unity's modern input systems. The game works on both mouse and keyboard as well as gamepad, with the controls for both shown above and in-game. The only thing that I couldn't make work was the final end screen menu which doesn't work on the gamepad. 
 ### Two Abilities
-
+For this, I implemented a melee attack and a ranged attack. Both attacks use many variables that are easily changeable and accessible within the engine, however I was unable to find the time to make these work from a data asset. Currently it is possible to create a "third ability" from these but the code would have to be duplicated or an abilities values could be changed but then that would overwrite the ability, not create a new one.
 ### Enemy and Feedback
-
+When the game starts, there is a base enemy in front of the player, with more enemies spawning from spawners over time. This enemy searches for and tracks/follows the player, dealing damage if they come into contact. Both the player and enemy share the same health script, with both accessing and using it in different ways. The two game-feel touches I added consisted of a camera shake, which triggers whenever a player is damaged, and a hit flash that occurs whenever the player or an enemy is damaged but not killed.
 ## Known issues
 - The bullets spawn too far away from the player so they can spawn behind a close enemy.
 - The controller is not able to use the game over menu's buttons to restart or quit the game.
-- Both abilites could definitely have some balancing work done on them. I originally wanted the sword to be close range and powerful and the gun to be long range and weaker but they don't feel perfect in terms of balancing. 
+- Both abilities could definitely have some balancing work done on them. I originally wanted the sword to be close range and powerful and the gun to be long range and weaker but they don't feel perfect in terms of balancing. 
 - The border walls don't stop the player from leaving the designated play area.
 - The dash bar won't stay central even with anchor set to lower centre.
+- The abilities don't use a data asset as I couldn't find the time that I thought I would have to implement it after everything else I wanted was added.
 
 ## Asset Credits
 Floor Material: https://assetstore.unity.com/packages/2d/textures-materials/stone/dungeon-floors-and-walls-20-free-samples-280741 <br>
@@ -45,7 +46,7 @@ Background Music by <a href="https://pixabay.com/users/mondamusic-54713575/?utm_
 ## Time Spent
 16/12/26: 4h 47m <br>
 17/12/26: 6h 36m <br>
-18/12/26: 
-### Total
+18/12/26: 20m
+Total: 11h 23m
 
 

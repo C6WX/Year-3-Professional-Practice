@@ -3323,3 +3323,6 @@
 [2026-12-17T22:01:35.660Z] [DEBUG] log [cursor] getCursorPostInstall: loginExec command="agent"
 [2026-12-17T22:01:35.726Z] [DEBUG] log [provider-version] Fetched versions: [{"id":"codex","version":"0.9.5","isCustom":true},{"id":"gemini","isCustom":true}]
 [2026-12-17T22:01:35.726Z] [DEBUG] log Sent provider versions: 2 providers
+[2026-12-17T22:25:18.462Z] [INFO] log Shutdown request received from client editor-27776-8hnjup
+[2026-12-17T22:25:18.462Z] [INFO] log Unity client requested immediate shutdown - shutting down now, reason: Shutdown requested by client
+[2026-12-17T22:25:18.463Z] [INFO] log Shutdown: Initiating graceful shutdown: Shutdown requested by client
